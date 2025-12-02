@@ -1,0 +1,24 @@
+[6.419s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/hello_world': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/hello_world/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/hello_world build --build-base /home/ubuntu/ros2_osh_ws/build/hello_world/build install --record /home/ubuntu/ros2_osh_ws/build/hello_world/install.log --single-version-externally-managed install_data
+[7.741s] running egg_info
+[7.750s] writing ../../build/hello_world/hello_world.egg-info/PKG-INFO
+[7.754s] writing dependency_links to ../../build/hello_world/hello_world.egg-info/dependency_links.txt
+[7.756s] writing entry points to ../../build/hello_world/hello_world.egg-info/entry_points.txt
+[7.758s] writing requirements to ../../build/hello_world/hello_world.egg-info/requires.txt
+[7.759s] writing top-level names to ../../build/hello_world/hello_world.egg-info/top_level.txt
+[7.808s] reading manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'
+[7.812s] writing manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'
+[7.813s] running build
+[7.813s] running build_py
+[7.820s] running install
+[7.824s] running install_lib
+[7.838s] running install_data
+[7.839s] running install_egg_info
+[7.842s] removing '/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world-0.0.0-py3.10.egg-info' (and everything under it)
+[7.844s] Copying ../../build/hello_world/hello_world.egg-info to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world-0.0.0-py3.10.egg-info
+[7.858s] running install_scripts
+[7.961s] Installing battery_listen script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[7.969s] Installing hello_world_listen script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[7.971s] Installing hello_world_talk script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[7.973s] Installing osh_puppy_bridge script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[7.976s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/hello_world/install.log'
+[8.323s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/hello_world' returned '0': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/hello_world/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/hello_world build --build-base /home/ubuntu/ros2_osh_ws/build/hello_world/build install --record /home/ubuntu/ros2_osh_ws/build/hello_world/install.log --single-version-externally-managed install_data

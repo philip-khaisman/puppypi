@@ -1,0 +1,33 @@
+[2.947s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/puppy_bringup': PYTHONPATH=/home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build/puppy_bringup build --build-base /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build install --record /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/install.log --single-version-externally-managed install_data
+[4.029s] running egg_info
+[4.031s] creating build/puppy_bringup/puppy_bringup.egg-info
+[4.031s] writing build/puppy_bringup/puppy_bringup.egg-info/PKG-INFO
+[4.032s] writing dependency_links to build/puppy_bringup/puppy_bringup.egg-info/dependency_links.txt
+[4.033s] writing entry points to build/puppy_bringup/puppy_bringup.egg-info/entry_points.txt
+[4.033s] writing requirements to build/puppy_bringup/puppy_bringup.egg-info/requires.txt
+[4.034s] writing top-level names to build/puppy_bringup/puppy_bringup.egg-info/top_level.txt
+[4.040s] writing manifest file 'build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'
+[4.046s] reading manifest file 'build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'
+[4.049s] writing manifest file 'build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'
+[4.049s] running build
+[4.049s] running build_py
+[4.050s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build
+[4.050s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build/lib
+[4.050s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build/lib/puppy_bringup
+[4.051s] copying puppy_bringup/__init__.py -> /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build/lib/puppy_bringup
+[4.051s] running install
+[4.052s] running install_lib
+[4.055s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup
+[4.056s] copying /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build/lib/puppy_bringup/__init__.py -> /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup
+[4.059s] byte-compiling /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup/__init__.py to __init__.cpython-310.pyc
+[4.060s] running install_data
+[4.060s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/share/ament_index
+[4.061s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/share/ament_index/resource_index
+[4.061s] creating /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/share/ament_index/resource_index/packages
+[4.062s] copying resource/puppy_bringup -> /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/share/ament_index/resource_index/packages
+[4.062s] copying package.xml -> /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/share/puppy_bringup
+[4.063s] running install_egg_info
+[4.074s] Copying build/puppy_bringup/puppy_bringup.egg-info to /home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup-0.0.0-py3.10.egg-info
+[4.078s] running install_scripts
+[4.159s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/install.log'
+[4.290s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/puppy_bringup' returned '0': PYTHONPATH=/home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_osh_ws/src/puppy_bringup/install/puppy_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build/puppy_bringup build --build-base /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/build install --record /home/ubuntu/ros2_osh_ws/src/puppy_bringup/build/puppy_bringup/install.log --single-version-externally-managed install_data

@@ -1,0 +1,132 @@
+[0.000000] (-) TimerEvent: {}
+[0.001655] (hello_world) JobQueued: {'identifier': 'hello_world', 'dependencies': OrderedDict()}
+[0.002572] (puppy_bringup) JobQueued: {'identifier': 'puppy_bringup', 'dependencies': OrderedDict()}
+[0.002659] (hello_world) JobStarted: {'identifier': 'hello_world'}
+[0.099289] (-) TimerEvent: {}
+[0.161814] (puppy_bringup) JobStarted: {'identifier': 'puppy_bringup'}
+[0.247802] (-) TimerEvent: {}
+[0.349652] (-) TimerEvent: {}
+[0.450273] (-) TimerEvent: {}
+[0.550865] (-) TimerEvent: {}
+[0.651460] (-) TimerEvent: {}
+[0.752049] (-) TimerEvent: {}
+[0.852653] (-) TimerEvent: {}
+[0.953221] (-) TimerEvent: {}
+[1.053807] (-) TimerEvent: {}
+[1.154393] (-) TimerEvent: {}
+[1.254970] (-) TimerEvent: {}
+[1.355520] (-) TimerEvent: {}
+[1.456215] (-) TimerEvent: {}
+[1.557068] (-) TimerEvent: {}
+[1.657745] (-) TimerEvent: {}
+[1.758329] (-) TimerEvent: {}
+[1.859032] (-) TimerEvent: {}
+[1.960079] (-) TimerEvent: {}
+[2.060701] (-) TimerEvent: {}
+[2.161819] (-) TimerEvent: {}
+[2.262562] (-) TimerEvent: {}
+[2.363424] (-) TimerEvent: {}
+[2.464012] (-) TimerEvent: {}
+[2.564831] (-) TimerEvent: {}
+[2.665572] (-) TimerEvent: {}
+[2.769389] (-) TimerEvent: {}
+[2.870006] (-) TimerEvent: {}
+[2.970705] (-) TimerEvent: {}
+[3.071810] (-) TimerEvent: {}
+[3.172458] (-) TimerEvent: {}
+[3.274445] (-) TimerEvent: {}
+[3.375500] (-) TimerEvent: {}
+[3.477569] (-) TimerEvent: {}
+[3.578647] (-) TimerEvent: {}
+[3.679734] (-) TimerEvent: {}
+[3.780614] (-) TimerEvent: {}
+[3.899238] (-) TimerEvent: {}
+[3.999881] (-) TimerEvent: {}
+[4.100890] (-) TimerEvent: {}
+[4.201817] (-) TimerEvent: {}
+[4.303099] (-) TimerEvent: {}
+[4.403686] (-) TimerEvent: {}
+[4.504414] (-) TimerEvent: {}
+[4.605216] (-) TimerEvent: {}
+[4.705854] (-) TimerEvent: {}
+[4.806462] (-) TimerEvent: {}
+[4.907204] (-) TimerEvent: {}
+[5.007812] (-) TimerEvent: {}
+[5.108447] (-) TimerEvent: {}
+[5.209130] (-) TimerEvent: {}
+[5.310121] (-) TimerEvent: {}
+[5.410842] (-) TimerEvent: {}
+[5.511508] (-) TimerEvent: {}
+[5.612254] (-) TimerEvent: {}
+[5.712929] (-) TimerEvent: {}
+[5.813688] (-) TimerEvent: {}
+[5.914659] (-) TimerEvent: {}
+[6.017184] (-) TimerEvent: {}
+[6.118953] (-) TimerEvent: {}
+[6.173376] (puppy_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/puppy_bringup', 'build', '--build-base', '/home/ubuntu/ros2_osh_ws/build/puppy_bringup/build', 'install', '--record', '/home/ubuntu/ros2_osh_ws/build/puppy_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/ros2_osh_ws/src/puppy_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'HOSTNAME': 'raspberrypi', 'SHLVL': '1', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs/lib:/home/ubuntu/ros2_ws/install/puppy_control_msgs/lib:/home/ubuntu/ros2_ws/install/interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/home/ubuntu/ros2_osh_ws/src', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'COLCON_PREFIX_PATH': '/home/ubuntu/ros2_ws/install:/home/ubuntu/ros2_osh_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/root/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'XAUTHORITY': '', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/ubuntu/ros2_osh_ws/install/puppy_bringup:/home/ubuntu/ros2_osh_ws/install/hello_world:/home/ubuntu/ros2_ws/install/slam:/home/ubuntu/ros2_ws/install/sdk:/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs:/home/ubuntu/ros2_ws/install/ros_robot_controller:/home/ubuntu/ros2_ws/install/puppypi_description:/home/ubuntu/ros2_ws/install/puppy_control_msgs:/home/ubuntu/ros2_ws/install/puppy_control:/home/ubuntu/ros2_ws/install/peripherals:/home/ubuntu/ros2_ws/install/navigation:/home/ubuntu/ros2_ws/install/lab_config:/home/ubuntu/ros2_ws/install/interfaces:/home/ubuntu/ros2_ws/install/example:/home/ubuntu/ros2_ws/install/demo:/home/ubuntu/ros2_ws/install/app:/opt/ros/humble', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/ubuntu/ros2_osh_ws/build/puppy_bringup', 'PYTHONPATH': '/home/ubuntu/ros2_osh_ws/build/puppy_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/slam/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/sdk/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/puppypi_description/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/puppy_control_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_ws/install/puppy_control/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/peripherals/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/navigation/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/lab_config/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_ws/install/example/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/demo/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/app/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs:/home/ubuntu/ros2_ws/install/puppy_control_msgs:/home/ubuntu/ros2_ws/install/interfaces'}, 'shell': False}
+[6.193032] (hello_world) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/hello_world', 'build', '--build-base', '/home/ubuntu/ros2_osh_ws/build/hello_world/build', 'install', '--record', '/home/ubuntu/ros2_osh_ws/build/hello_world/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/ros2_osh_ws/src/hello_world', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'HOSTNAME': 'raspberrypi', 'SHLVL': '1', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs/lib:/home/ubuntu/ros2_ws/install/puppy_control_msgs/lib:/home/ubuntu/ros2_ws/install/interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/home/ubuntu/ros2_osh_ws/src', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'COLCON_PREFIX_PATH': '/home/ubuntu/ros2_ws/install:/home/ubuntu/ros2_osh_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/root/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'XAUTHORITY': '', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/ubuntu/ros2_osh_ws/install/puppy_bringup:/home/ubuntu/ros2_osh_ws/install/hello_world:/home/ubuntu/ros2_ws/install/slam:/home/ubuntu/ros2_ws/install/sdk:/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs:/home/ubuntu/ros2_ws/install/ros_robot_controller:/home/ubuntu/ros2_ws/install/puppypi_description:/home/ubuntu/ros2_ws/install/puppy_control_msgs:/home/ubuntu/ros2_ws/install/puppy_control:/home/ubuntu/ros2_ws/install/peripherals:/home/ubuntu/ros2_ws/install/navigation:/home/ubuntu/ros2_ws/install/lab_config:/home/ubuntu/ros2_ws/install/interfaces:/home/ubuntu/ros2_ws/install/example:/home/ubuntu/ros2_ws/install/demo:/home/ubuntu/ros2_ws/install/app:/opt/ros/humble', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/ubuntu/ros2_osh_ws/build/hello_world', 'PYTHONPATH': '/home/ubuntu/ros2_osh_ws/build/hello_world/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/slam/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/sdk/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/puppypi_description/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/puppy_control_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_ws/install/puppy_control/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/peripherals/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/navigation/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/lab_config/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_ws/install/example/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/demo/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/install/app/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ros2_ws/install/ros_robot_controller_msgs:/home/ubuntu/ros2_ws/install/puppy_control_msgs:/home/ubuntu/ros2_ws/install/interfaces'}, 'shell': False}
+[6.219049] (-) TimerEvent: {}
+[6.319683] (-) TimerEvent: {}
+[6.420289] (-) TimerEvent: {}
+[6.520995] (-) TimerEvent: {}
+[6.622016] (-) TimerEvent: {}
+[6.722897] (-) TimerEvent: {}
+[6.823509] (-) TimerEvent: {}
+[6.924242] (-) TimerEvent: {}
+[7.025043] (-) TimerEvent: {}
+[7.125717] (-) TimerEvent: {}
+[7.226499] (-) TimerEvent: {}
+[7.327520] (-) TimerEvent: {}
+[7.428310] (-) TimerEvent: {}
+[7.461553] (hello_world) StdoutLine: {'line': b'running egg_info\n'}
+[7.462260] (puppy_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[7.463075] (puppy_bringup) StdoutLine: {'line': b'writing ../../build/puppy_bringup/puppy_bringup.egg-info/PKG-INFO\n'}
+[7.463356] (hello_world) StdoutLine: {'line': b'writing ../../build/hello_world/hello_world.egg-info/PKG-INFO\n'}
+[7.474165] (hello_world) StdoutLine: {'line': b'writing dependency_links to ../../build/hello_world/hello_world.egg-info/dependency_links.txt\n'}
+[7.475710] (puppy_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/puppy_bringup/puppy_bringup.egg-info/dependency_links.txt\n'}
+[7.477011] (hello_world) StdoutLine: {'line': b'writing entry points to ../../build/hello_world/hello_world.egg-info/entry_points.txt\n'}
+[7.477952] (hello_world) StdoutLine: {'line': b'writing requirements to ../../build/hello_world/hello_world.egg-info/requires.txt\n'}
+[7.478569] (puppy_bringup) StdoutLine: {'line': b'writing entry points to ../../build/puppy_bringup/puppy_bringup.egg-info/entry_points.txt\n'}
+[7.479141] (hello_world) StdoutLine: {'line': b'writing top-level names to ../../build/hello_world/hello_world.egg-info/top_level.txt\n'}
+[7.479802] (puppy_bringup) StdoutLine: {'line': b'writing requirements to ../../build/puppy_bringup/puppy_bringup.egg-info/requires.txt\n'}
+[7.480228] (puppy_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/puppy_bringup/puppy_bringup.egg-info/top_level.txt\n'}
+[7.528478] (-) TimerEvent: {}
+[7.532829] (puppy_bringup) StdoutLine: {'line': b"reading manifest file '../../build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'\n"}
+[7.535654] (hello_world) StdoutLine: {'line': b"reading manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'\n"}
+[7.539225] (puppy_bringup) StdoutLine: {'line': b"writing manifest file '../../build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'\n"}
+[7.539909] (hello_world) StdoutLine: {'line': b"writing manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'\n"}
+[7.540498] (hello_world) StdoutLine: {'line': b'running build\n'}
+[7.540995] (hello_world) StdoutLine: {'line': b'running build_py\n'}
+[7.541285] (puppy_bringup) StdoutLine: {'line': b'running build\n'}
+[7.541569] (puppy_bringup) StdoutLine: {'line': b'running build_py\n'}
+[7.547506] (puppy_bringup) StdoutLine: {'line': b'running install\n'}
+[7.548792] (puppy_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[7.549360] (hello_world) StdoutLine: {'line': b'running install\n'}
+[7.550681] (hello_world) StdoutLine: {'line': b'running install_lib\n'}
+[7.559272] (puppy_bringup) StdoutLine: {'line': b'running install_data\n'}
+[7.559816] (puppy_bringup) StdoutLine: {'line': b'copying launch/start_nodes.launch.py -> /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/puppy_bringup/launch\n'}
+[7.561552] (puppy_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[7.562225] (hello_world) StdoutLine: {'line': b'running install_data\n'}
+[7.562977] (hello_world) StdoutLine: {'line': b'running install_egg_info\n'}
+[7.568998] (hello_world) StdoutLine: {'line': b"removing '/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[7.570665] (hello_world) StdoutLine: {'line': b'Copying ../../build/hello_world/hello_world.egg-info to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world-0.0.0-py3.10.egg-info\n'}
+[7.571504] (puppy_bringup) StdoutLine: {'line': b"removing '/home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[7.577607] (puppy_bringup) StdoutLine: {'line': b'Copying ../../build/puppy_bringup/puppy_bringup.egg-info to /home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup-0.0.0-py3.10.egg-info\n'}
+[7.586689] (hello_world) StdoutLine: {'line': b'running install_scripts\n'}
+[7.587424] (puppy_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[7.629540] (-) TimerEvent: {}
+[7.685964] (puppy_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/puppy_bringup/install.log'\n"}
+[7.701600] (hello_world) StdoutLine: {'line': b'Installing battery_listen script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world\n'}
+[7.702547] (hello_world) StdoutLine: {'line': b'Installing hello_world_listen script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world\n'}
+[7.703344] (hello_world) StdoutLine: {'line': b'Installing hello_world_talk script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world\n'}
+[7.709598] (hello_world) StdoutLine: {'line': b'Installing osh_puppy_bridge script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world\n'}
+[7.711088] (hello_world) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/hello_world/install.log'\n"}
+[7.729918] (-) TimerEvent: {}
+[7.832102] (-) TimerEvent: {}
+[7.882728] (puppy_bringup) CommandEnded: {'returncode': 0}
+[7.932163] (-) TimerEvent: {}
+[8.023403] (puppy_bringup) JobEnded: {'identifier': 'puppy_bringup', 'rc': 0}
+[8.028805] (hello_world) CommandEnded: {'returncode': 0}
+[8.033377] (-) TimerEvent: {}
+[8.064854] (hello_world) JobEnded: {'identifier': 'hello_world', 'rc': 0}
+[8.068212] (-) EventReactorShutdown: {}

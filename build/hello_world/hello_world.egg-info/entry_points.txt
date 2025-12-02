@@ -1,0 +1,6 @@
+[console_scripts]
+battery_listen = hello_world.battery_listener:main
+hello_world_listen = hello_world.hello_world_listener:main
+hello_world_talk = hello_world.hello_world_talker:main
+osh_puppy_bridge = hello_world.osh_puppy_bridge.main
+
