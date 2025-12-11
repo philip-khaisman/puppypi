@@ -1,0 +1,135 @@
+[0.272s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_library': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosbridge_library -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosbridge_library
+[0.459s] -- The C compiler identification is GNU 11.4.0
+[0.652s] -- The CXX compiler identification is GNU 11.4.0
+[0.671s] -- Detecting C compiler ABI info
+[0.893s] -- Detecting C compiler ABI info - done
+[0.916s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.917s] -- Detecting C compile features
+[0.918s] -- Detecting C compile features - done
+[0.928s] -- Detecting CXX compiler ABI info
+[1.196s] -- Detecting CXX compiler ABI info - done
+[1.220s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.221s] -- Detecting CXX compile features
+[1.221s] -- Detecting CXX compile features - done
+[1.227s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.833s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[6.350s] -- Found ament_cmake_mypy: 0.12.14 (/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy/share/ament_cmake_mypy/cmake)
+[6.353s] -- Configuring done
+[6.363s] -- Generating done
+[6.366s] -- Build files have been written to: /home/ubuntu/ros2_osh_ws/build/rosbridge_library
+[6.394s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_library' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosbridge_library -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosbridge_library
+[6.397s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_library': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/rosbridge_library -- -j4 -l4
+[6.556s] Built target ament_cmake_python_copy_rosbridge_library
+[7.535s] running egg_info
+[7.536s] creating rosbridge_library.egg-info
+[7.537s] writing rosbridge_library.egg-info/PKG-INFO
+[7.537s] writing dependency_links to rosbridge_library.egg-info/dependency_links.txt
+[7.538s] writing top-level names to rosbridge_library.egg-info/top_level.txt
+[7.544s] writing manifest file 'rosbridge_library.egg-info/SOURCES.txt'
+[7.553s] reading manifest file 'rosbridge_library.egg-info/SOURCES.txt'
+[7.558s] writing manifest file 'rosbridge_library.egg-info/SOURCES.txt'
+[7.687s] Built target ament_cmake_python_build_rosbridge_library_egg
+[7.725s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_library' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/rosbridge_library -- -j4 -l4
+[7.782s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_library': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/rosbridge_library
+[7.811s] -- Install configuration: ""
+[7.811s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/environment/pythonpath.sh
+[7.812s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/environment/pythonpath.dsv
+[7.813s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library-2.0.4-py3.10.egg-info
+[7.813s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library-2.0.4-py3.10.egg-info/SOURCES.txt
+[7.814s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library-2.0.4-py3.10.egg-info/dependency_links.txt
+[7.814s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library-2.0.4-py3.10.egg-info/top_level.txt
+[7.815s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library-2.0.4-py3.10.egg-info/PKG-INFO
+[7.815s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library
+[7.816s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities
+[7.817s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/advertise.py
+[7.817s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/action_result.py
+[7.817s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/publish.py
+[7.818s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/send_action_goal.py
+[7.818s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/service_response.py
+[7.819s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/advertise_service.py
+[7.819s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/unadvertise_action.py
+[7.820s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/action_feedback.py
+[7.820s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/subscribe.py
+[7.821s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/advertise_action.py
+[7.822s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/unadvertise_service.py
+[7.823s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/fragmentation.py
+[7.823s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/call_service.py
+[7.824s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/defragmentation.py
+[7.824s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/__init__.py
+[7.824s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capability.py
+[7.825s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/protocol.py
+[7.825s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/util
+[7.825s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/util/ros.py
+[7.825s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/util/__init__.py
+[7.826s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/rosbridge_protocol.py
+[7.827s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal
+[7.827s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/actions.py
+[7.827s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/subscription_modifiers.py
+[7.828s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/cbor_conversion.py
+[7.828s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/type_support.py
+[7.829s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/outgoing_message.py
+[7.829s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/subscribers.py
+[7.830s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/exceptions.py
+[7.830s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/services.py
+[7.830s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/pngcompression.py
+[7.830s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/ros_loader.py
+[7.831s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/publishers.py
+[7.831s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/message_conversion.py
+[7.831s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/topics.py
+[7.831s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/__init__.py
+[7.832s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/__init__.py
+[8.053s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library'...
+[8.054s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/__init__.py'...
+[8.055s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities'...
+[8.056s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/__init__.py'...
+[8.060s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/action_feedback.py'...
+[8.061s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/action_result.py'...
+[8.062s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/advertise.py'...
+[8.062s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/advertise_action.py'...
+[8.063s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/advertise_service.py'...
+[8.064s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/call_service.py'...
+[8.065s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/defragmentation.py'...
+[8.065s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/fragmentation.py'...
+[8.066s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/publish.py'...
+[8.066s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/send_action_goal.py'...
+[8.066s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/service_response.py'...
+[8.067s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/subscribe.py'...
+[8.067s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/unadvertise_action.py'...
+[8.067s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capabilities/unadvertise_service.py'...
+[8.068s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/capability.py'...
+[8.068s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal'...
+[8.068s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/__init__.py'...
+[8.069s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/actions.py'...
+[8.069s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/cbor_conversion.py'...
+[8.069s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/exceptions.py'...
+[8.070s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/message_conversion.py'...
+[8.070s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/outgoing_message.py'...
+[8.071s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/pngcompression.py'...
+[8.071s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/publishers.py'...
+[8.072s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/ros_loader.py'...
+[8.073s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/services.py'...
+[8.074s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/subscribers.py'...
+[8.074s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/subscription_modifiers.py'...
+[8.075s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/topics.py'...
+[8.075s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/internal/type_support.py'...
+[8.075s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/protocol.py'...
+[8.078s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/rosbridge_protocol.py'...
+[8.078s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/util'...
+[8.079s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/util/__init__.py'...
+[8.079s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages/rosbridge_library/util/ros.py'...
+[8.080s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/ament_index/resource_index/package_run_dependencies/rosbridge_library
+[8.080s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/ament_index/resource_index/parent_prefix_path/rosbridge_library
+[8.081s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/environment/ament_prefix_path.sh
+[8.081s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/environment/ament_prefix_path.dsv
+[8.082s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/environment/path.sh
+[8.082s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/environment/path.dsv
+[8.083s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/local_setup.bash
+[8.084s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/local_setup.sh
+[8.084s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/local_setup.zsh
+[8.085s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/local_setup.dsv
+[8.086s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/package.dsv
+[8.086s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/ament_index/resource_index/packages/rosbridge_library
+[8.087s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/cmake/rosbridge_libraryConfig.cmake
+[8.088s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/cmake/rosbridge_libraryConfig-version.cmake
+[8.088s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_library/share/rosbridge_library/package.xml
+[8.099s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_library' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_test_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/rosbridge_library

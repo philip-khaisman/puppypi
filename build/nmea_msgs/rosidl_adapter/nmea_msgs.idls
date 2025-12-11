@@ -1,0 +1,10 @@
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Sentence.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gpgga.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gpgsa.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gpgst.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gpgsv.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/GpgsvSatellite.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gprmc.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gpvtg.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gpzda.idl
+/home/ubuntu/ros2_osh_ws/build/nmea_msgs/rosidl_adapter/nmea_msgs:msg/Gphdt.idl

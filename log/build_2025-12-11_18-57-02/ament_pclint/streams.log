@@ -1,0 +1,81 @@
+[8.540s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pclint': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pclint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pclint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pclint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pclint/install.log --single-version-externally-managed
+[11.294s] running egg_info
+[11.295s] creating ../../../../build/ament_pclint/ament_pclint.egg-info
+[11.296s] writing ../../../../build/ament_pclint/ament_pclint.egg-info/PKG-INFO
+[11.296s] writing dependency_links to ../../../../build/ament_pclint/ament_pclint.egg-info/dependency_links.txt
+[11.297s] writing entry points to ../../../../build/ament_pclint/ament_pclint.egg-info/entry_points.txt
+[11.297s] writing requirements to ../../../../build/ament_pclint/ament_pclint.egg-info/requires.txt
+[11.298s] writing top-level names to ../../../../build/ament_pclint/ament_pclint.egg-info/top_level.txt
+[11.324s] writing manifest file '../../../../build/ament_pclint/ament_pclint.egg-info/SOURCES.txt'
+[11.335s] reading manifest file '../../../../build/ament_pclint/ament_pclint.egg-info/SOURCES.txt'
+[11.343s] writing manifest file '../../../../build/ament_pclint/ament_pclint.egg-info/SOURCES.txt'
+[11.344s] running build
+[11.351s] running build_py
+[11.351s] creating /home/ubuntu/ros2_osh_ws/build/ament_pclint/build
+[11.352s] creating /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib
+[11.352s] creating /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint
+[11.353s] copying ament_pclint/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint
+[11.353s] copying ament_pclint/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint
+[11.353s] creating /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.354s] creating /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.354s] copying ament_pclint/config/gcc/co-g++.h -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.360s] copying ament_pclint/config/gcc/co-g++.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.360s] copying ament_pclint/config/gcc/co-gcc.h -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.361s] copying ament_pclint/config/gcc/co-gcc.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.361s] copying ament_pclint/config/gcc/co-osx-g++.h -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.362s] copying ament_pclint/config/gcc/co-osx-g++.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.362s] copying ament_pclint/config/gcc/co-osx-gcc.h -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.367s] copying ament_pclint/config/gcc/co-osx-gcc.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc
+[11.368s] creating /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc
+[11.368s] copying ament_pclint/config/msvc/co-cl.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc
+[11.369s] copying ament_pclint/config/msvc/co-cl++.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc
+[11.369s] copying ament_pclint/config/msvc/co-cl.h -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc
+[11.375s] copying ament_pclint/config/au-misra3.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.376s] copying ament_pclint/config/au-misra3-amd1.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.377s] copying ament_pclint/config/au-misra-cpp.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.377s] copying ament_pclint/config/c99.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.378s] copying ament_pclint/config/c++.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.378s] copying ament_pclint/config/deprecate.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.379s] copying ament_pclint/config/env-xml.lnt -> /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config
+[11.379s] running install
+[11.379s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[11.380s]   warnings.warn(
+[11.383s] running install_lib
+[11.383s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint
+[11.386s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint
+[11.387s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.388s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/msvc
+[11.388s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc/co-cl.h -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/msvc
+[11.388s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc/co-cl.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/msvc
+[11.389s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/msvc/co-cl++.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/msvc
+[11.389s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/env-xml.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.389s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/au-misra3.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.390s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/deprecate.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.395s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/au-misra-cpp.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.395s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/au-misra3-amd1.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.403s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.405s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-gcc.h -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.415s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-g++.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.417s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-osx-g++.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.422s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-osx-g++.h -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.425s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-osx-gcc.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.425s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-g++.h -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.426s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-osx-gcc.h -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.426s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/gcc/co-gcc.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config/gcc
+[11.431s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/c++.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.431s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/config/c99.lnt -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/config
+[11.432s] copying /home/ubuntu/ros2_osh_ws/build/ament_pclint/build/lib/ament_pclint/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint
+[11.433s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/main.py to main.cpython-310.pyc
+[11.433s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint/__init__.py to __init__.cpython-310.pyc
+[11.433s] running install_data
+[11.434s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/share/ament_pclint
+[11.434s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/share/ament_index
+[11.439s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/share/ament_index/resource_index
+[11.439s] creating /home/ubuntu/ros2_osh_ws/install/ament_pclint/share/ament_index/resource_index/packages
+[11.440s] copying resource/ament_pclint -> /home/ubuntu/ros2_osh_ws/install/ament_pclint/share/ament_index/resource_index/packages
+[11.440s] running install_egg_info
+[11.443s] Copying ../../../../build/ament_pclint/ament_pclint.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages/ament_pclint-0.12.14-py3.10.egg-info
+[11.444s] running install_scripts
+[11.555s] Installing ament_pclint script to /home/ubuntu/ros2_osh_ws/install/ament_pclint/bin
+[11.557s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_pclint/install.log'
+[11.812s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pclint' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pclint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pclint/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pclint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pclint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pclint/install.log --single-version-externally-managed

@@ -1,0 +1,38 @@
+[7.441s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_lint': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_lint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_lint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_lint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_lint/install.log --single-version-externally-managed
+[9.403s] running egg_info
+[9.406s] creating ../../../../build/ament_lint/ament_lint.egg-info
+[9.408s] writing ../../../../build/ament_lint/ament_lint.egg-info/PKG-INFO
+[9.409s] writing dependency_links to ../../../../build/ament_lint/ament_lint.egg-info/dependency_links.txt
+[9.410s] writing entry points to ../../../../build/ament_lint/ament_lint.egg-info/entry_points.txt
+[9.410s] writing requirements to ../../../../build/ament_lint/ament_lint.egg-info/requires.txt
+[9.414s] writing top-level names to ../../../../build/ament_lint/ament_lint.egg-info/top_level.txt
+[9.426s] writing manifest file '../../../../build/ament_lint/ament_lint.egg-info/SOURCES.txt'
+[9.432s] reading manifest file '../../../../build/ament_lint/ament_lint.egg-info/SOURCES.txt'
+[9.440s] writing manifest file '../../../../build/ament_lint/ament_lint.egg-info/SOURCES.txt'
+[9.441s] running build
+[9.446s] running build_py
+[9.446s] creating /home/ubuntu/ros2_osh_ws/build/ament_lint/build
+[9.447s] creating /home/ubuntu/ros2_osh_ws/build/ament_lint/build/lib
+[9.447s] creating /home/ubuntu/ros2_osh_ws/build/ament_lint/build/lib/ament_lint
+[9.450s] copying ament_lint/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/build/ament_lint/build/lib/ament_lint
+[9.450s] copying ament_lint/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_lint/build/lib/ament_lint
+[9.451s] running install
+[9.451s] running install_lib
+[9.456s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[9.457s]   warnings.warn(
+[9.457s] creating /home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages/ament_lint
+[9.462s] copying /home/ubuntu/ros2_osh_ws/build/ament_lint/build/lib/ament_lint/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages/ament_lint
+[9.462s] copying /home/ubuntu/ros2_osh_ws/build/ament_lint/build/lib/ament_lint/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages/ament_lint
+[9.465s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages/ament_lint/pytest_marker.py to pytest_marker.cpython-310.pyc
+[9.466s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages/ament_lint/__init__.py to __init__.cpython-310.pyc
+[9.466s] running install_data
+[9.467s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_lint/share/ament_lint
+[9.467s] creating /home/ubuntu/ros2_osh_ws/install/ament_lint/share/ament_index
+[9.468s] creating /home/ubuntu/ros2_osh_ws/install/ament_lint/share/ament_index/resource_index
+[9.468s] creating /home/ubuntu/ros2_osh_ws/install/ament_lint/share/ament_index/resource_index/packages
+[9.468s] copying resource/ament_lint -> /home/ubuntu/ros2_osh_ws/install/ament_lint/share/ament_index/resource_index/packages
+[9.469s] running install_egg_info
+[9.470s] Copying ../../../../build/ament_lint/ament_lint.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages/ament_lint-0.12.14-py3.10.egg-info
+[9.473s] running install_scripts
+[9.588s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_lint/install.log'
+[9.841s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_lint' returned '0': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_lint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_lint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_lint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_lint/install.log --single-version-externally-managed

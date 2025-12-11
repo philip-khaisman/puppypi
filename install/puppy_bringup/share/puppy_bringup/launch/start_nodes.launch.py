@@ -32,11 +32,20 @@ def generate_launch_description():
             namespace='rosapi',
             executable='rosapi_node',
             name='rosapi'
-        ),
+        ), 
         Node(
             package='usb_cam',
             namespace='usb_cam',
             executable='usb_cam_node_exe',
             name='usb_cam'
+        ),
+        Node(
+            package='nmea_navsat_driver',
+            namespace='nmea_navsat_driver',
+            executable='nmea_serial_driver',
+            name='nmea_navsat_driver',
+            parameters=[{
+                'baud': 9600
+            }]
         )
     ])	

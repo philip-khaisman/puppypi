@@ -1,0 +1,76 @@
+[0.280s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_server': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/rosapi/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosbridge_server -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosbridge_server
+[0.467s] -- The C compiler identification is GNU 11.4.0
+[0.663s] -- The CXX compiler identification is GNU 11.4.0
+[0.682s] -- Detecting C compiler ABI info
+[0.902s] -- Detecting C compiler ABI info - done
+[0.926s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.927s] -- Detecting C compile features
+[0.928s] -- Detecting C compile features - done
+[0.938s] -- Detecting CXX compiler ABI info
+[1.192s] -- Detecting CXX compiler ABI info - done
+[1.221s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.222s] -- Detecting CXX compile features
+[1.222s] -- Detecting CXX compile features - done
+[1.232s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.844s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.821s] -- Found launch_testing_ament_cmake: 1.0.5 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[2.833s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.916s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.944s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.944s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.944s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.945s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[3.026s] -- Found PythonExtra: .so  
+[3.048s] -- Found ament_cmake_mypy: 0.12.14 (/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy/share/ament_cmake_mypy/cmake)
+[3.051s] -- Configuring done
+[3.063s] -- Generating done
+[3.066s] -- Build files have been written to: /home/ubuntu/ros2_osh_ws/build/rosbridge_server
+[3.085s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_server' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/rosapi/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosbridge_server -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosbridge_server
+[3.088s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_server': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/rosapi/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/rosbridge_server -- -j4 -l4
+[3.256s] Built target ament_cmake_python_copy_rosbridge_server
+[4.256s] running egg_info
+[4.258s] creating rosbridge_server.egg-info
+[4.259s] writing rosbridge_server.egg-info/PKG-INFO
+[4.263s] writing dependency_links to rosbridge_server.egg-info/dependency_links.txt
+[4.264s] writing top-level names to rosbridge_server.egg-info/top_level.txt
+[4.267s] writing manifest file 'rosbridge_server.egg-info/SOURCES.txt'
+[4.276s] reading manifest file 'rosbridge_server.egg-info/SOURCES.txt'
+[4.280s] writing manifest file 'rosbridge_server.egg-info/SOURCES.txt'
+[4.404s] Built target ament_cmake_python_build_rosbridge_server_egg
+[4.434s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_server' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/rosapi/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/rosbridge_server -- -j4 -l4
+[4.498s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_server': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/rosapi/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/rosbridge_server
+[4.517s] -- Install configuration: ""
+[4.517s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/environment/pythonpath.sh
+[4.518s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/environment/pythonpath.dsv
+[4.518s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server-2.0.4-py3.10.egg-info
+[4.518s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server-2.0.4-py3.10.egg-info/SOURCES.txt
+[4.519s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server-2.0.4-py3.10.egg-info/dependency_links.txt
+[4.519s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server-2.0.4-py3.10.egg-info/top_level.txt
+[4.520s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server-2.0.4-py3.10.egg-info/PKG-INFO
+[4.520s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server
+[4.520s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server/websocket_handler.py
+[4.521s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server/client_manager.py
+[4.521s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server/__init__.py
+[4.663s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server'...
+[4.664s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server/__init__.py'...
+[4.665s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server/client_manager.py'...
+[4.665s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_server/local/lib/python3.10/dist-packages/rosbridge_server/websocket_handler.py'...
+[4.688s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/ament_index/resource_index/package_run_dependencies/rosbridge_server
+[4.688s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/ament_index/resource_index/parent_prefix_path/rosbridge_server
+[4.688s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/environment/ament_prefix_path.sh
+[4.688s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/environment/ament_prefix_path.dsv
+[4.689s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/environment/path.sh
+[4.689s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/environment/path.dsv
+[4.690s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/local_setup.bash
+[4.690s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/local_setup.sh
+[4.690s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/local_setup.zsh
+[4.691s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/local_setup.dsv
+[4.691s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/package.dsv
+[4.691s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/ament_index/resource_index/packages/rosbridge_server
+[4.692s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/cmake/rosbridge_serverConfig.cmake
+[4.692s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/cmake/rosbridge_serverConfig-version.cmake
+[4.693s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/package.xml
+[4.693s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/lib/rosbridge_server/rosbridge_websocket.py
+[4.694s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/lib/rosbridge_server/rosbridge_websocket
+[4.694s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_server/share/rosbridge_server/launch/rosbridge_websocket_launch.xml
+[4.699s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_server' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/ament_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/rosapi:/home/ubuntu/ros2_osh_ws/install/rosbridge_library:/home/ubuntu/ros2_osh_ws/install/ament_cmake_mypy:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_mypy/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/install/rosapi/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_library/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/ros2_osh_ws/install/rosapi_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/rosbridge_server

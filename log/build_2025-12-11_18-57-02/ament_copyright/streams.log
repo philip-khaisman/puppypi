@@ -1,0 +1,114 @@
+[14.981s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_copyright': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_copyright/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_copyright build --build-base /home/ubuntu/ros2_osh_ws/build/ament_copyright/build install --record /home/ubuntu/ros2_osh_ws/build/ament_copyright/install.log --single-version-externally-managed
+[21.541s] running egg_info
+[21.550s] creating ../../../../build/ament_copyright/ament_copyright.egg-info
+[21.558s] writing ../../../../build/ament_copyright/ament_copyright.egg-info/PKG-INFO
+[21.559s] writing dependency_links to ../../../../build/ament_copyright/ament_copyright.egg-info/dependency_links.txt
+[21.565s] writing entry points to ../../../../build/ament_copyright/ament_copyright.egg-info/entry_points.txt
+[21.578s] writing requirements to ../../../../build/ament_copyright/ament_copyright.egg-info/requires.txt
+[21.581s] writing top-level names to ../../../../build/ament_copyright/ament_copyright.egg-info/top_level.txt
+[21.598s] writing manifest file '../../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[21.658s] reading manifest file '../../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[21.678s] writing manifest file '../../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[21.682s] running build
+[21.691s] running build_py
+[21.693s] creating /home/ubuntu/ros2_osh_ws/build/ament_copyright/build
+[21.696s] creating /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib
+[21.697s] creating /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.697s] copying ament_copyright/copyright_names.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.702s] copying ament_copyright/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.714s] copying ament_copyright/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.715s] copying ament_copyright/parser.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.715s] copying ament_copyright/crawler.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.716s] copying ament_copyright/licenses.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.716s] copying ament_copyright/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright
+[21.735s] creating /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.737s] copying ament_copyright/template/gplv3_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.755s] copying ament_copyright/template/mit_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.756s] copying ament_copyright/template/mit0_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.756s] copying ament_copyright/template/bsd_3clause_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.757s] copying ament_copyright/template/gplv3_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.765s] copying ament_copyright/template/bsd2_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.769s] copying ament_copyright/template/apache2_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.770s] copying ament_copyright/template/lgplv3_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.771s] copying ament_copyright/template/lgplv3_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.774s] copying ament_copyright/template/boost1_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.782s] copying ament_copyright/template/lgplv3_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.784s] copying ament_copyright/template/bsd2_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.794s] copying ament_copyright/template/boost1_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.796s] copying ament_copyright/template/mit0_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.797s] copying ament_copyright/template/apache2_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.799s] copying ament_copyright/template/mit_header_0.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.815s] copying ament_copyright/template/bsd_2clause_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.816s] copying ament_copyright/template/bsd_2clause_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.817s] copying ament_copyright/template/mit_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.834s] copying ament_copyright/template/mit_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.835s] copying ament_copyright/template/apache2_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.835s] copying ament_copyright/template/gplv3_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.842s] copying ament_copyright/template/bsd_3clause_header_0.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.843s] copying ament_copyright/template/bsd_3clause_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.844s] copying ament_copyright/template/bsd2_contributing.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.845s] copying ament_copyright/template/mit0_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.870s] copying ament_copyright/template/bsd_2clause_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.871s] copying ament_copyright/template/boost1_license.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.871s] copying ament_copyright/template/bsd_3clause_header.txt -> /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template
+[21.886s] running install
+[21.891s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[21.892s] running install_lib
+[21.902s]   warnings.warn(
+[21.908s] creating /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[21.919s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/copyright_names.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[21.919s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[21.941s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[21.949s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/parser.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[21.958s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/crawler.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[21.966s] creating /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.967s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/gplv3_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.967s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.968s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit0_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.968s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.978s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/gplv3_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.979s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd2_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.980s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/apache2_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[21.987s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.000s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.005s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/boost1_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.007s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.007s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd2_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.008s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/boost1_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.008s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit0_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.009s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/apache2_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.021s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_header_0.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.021s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.031s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.031s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.048s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.050s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/apache2_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.063s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/gplv3_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.064s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_header_0.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.065s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.074s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd2_contributing.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.075s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/mit0_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.082s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.083s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/boost1_license.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.083s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_header.txt -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[22.084s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/licenses.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[22.087s] copying /home/ubuntu/ros2_osh_ws/build/ament_copyright/build/lib/ament_copyright/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[22.094s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/copyright_names.py to copyright_names.cpython-310.pyc
+[22.103s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/main.py to main.cpython-310.pyc
+[22.178s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/pytest_marker.py to pytest_marker.cpython-310.pyc
+[22.179s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/parser.py to parser.cpython-310.pyc
+[22.202s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/crawler.py to crawler.cpython-310.pyc
+[22.214s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/licenses.py to licenses.cpython-310.pyc
+[22.231s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/__init__.py to __init__.cpython-310.pyc
+[22.244s] running install_data
+[22.257s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/share/ament_copyright
+[22.266s] creating /home/ubuntu/ros2_osh_ws/install/ament_copyright/share/ament_index
+[22.267s] creating /home/ubuntu/ros2_osh_ws/install/ament_copyright/share/ament_index/resource_index
+[22.267s] creating /home/ubuntu/ros2_osh_ws/install/ament_copyright/share/ament_index/resource_index/packages
+[22.267s] copying resource/ament_copyright -> /home/ubuntu/ros2_osh_ws/install/ament_copyright/share/ament_index/resource_index/packages
+[22.268s] running install_egg_info
+[22.306s] Copying ../../../../build/ament_copyright/ament_copyright.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright-0.12.14-py3.10.egg-info
+[22.359s] running install_scripts
+[22.757s] Installing ament_copyright script to /home/ubuntu/ros2_osh_ws/install/ament_copyright/bin
+[22.774s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_copyright/install.log'
+[23.108s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_copyright' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_copyright/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_copyright build --build-base /home/ubuntu/ros2_osh_ws/build/ament_copyright/build install --record /home/ubuntu/ros2_osh_ws/build/ament_copyright/install.log --single-version-externally-managed

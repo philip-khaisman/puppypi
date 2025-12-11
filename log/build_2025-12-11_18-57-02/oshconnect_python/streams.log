@@ -1,0 +1,105 @@
+[6.102s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/ros_osh_bridge/oshconnect_python': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/oshconnect_python/prefix_override:/home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/oshconnect_python build --build-base /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build install --record /home/ubuntu/ros2_osh_ws/build/oshconnect_python/install.log --single-version-externally-managed
+[8.327s] running egg_info
+[8.338s] creating ../../../build/oshconnect_python/oshconnect_python.egg-info
+[8.338s] writing ../../../build/oshconnect_python/oshconnect_python.egg-info/PKG-INFO
+[8.339s] writing dependency_links to ../../../build/oshconnect_python/oshconnect_python.egg-info/dependency_links.txt
+[8.339s] writing top-level names to ../../../build/oshconnect_python/oshconnect_python.egg-info/top_level.txt
+[8.344s] writing manifest file '../../../build/oshconnect_python/oshconnect_python.egg-info/SOURCES.txt'
+[8.364s] reading manifest file '../../../build/oshconnect_python/oshconnect_python.egg-info/SOURCES.txt'
+[8.368s] adding license file 'LICENSE'
+[8.370s] writing manifest file '../../../build/oshconnect_python/oshconnect_python.egg-info/SOURCES.txt'
+[8.374s] running build
+[8.375s] running build_py
+[8.376s] creating /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build
+[8.376s] creating /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib
+[8.378s] creating /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.378s] copying src/oshconnect/datastore.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.387s] copying src/oshconnect/network_properties.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.387s] copying src/oshconnect/schema_datamodels.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.388s] copying src/oshconnect/geometry.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.393s] copying src/oshconnect/resource_datamodels.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.394s] copying src/oshconnect/api_helpers.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.398s] copying src/oshconnect/encoding.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.401s] copying src/oshconnect/timemanagement.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.408s] copying src/oshconnect/eventbus.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.408s] copying src/oshconnect/oshconnectapi.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.412s] copying src/oshconnect/streamableresource.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.428s] copying src/oshconnect/swe_components.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.434s] copying src/oshconnect/styling.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.435s] copying src/oshconnect/__init__.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.436s] copying src/oshconnect/api_utils.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect
+[8.448s] creating /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.449s] copying src/oshconnect/csapi4py/request_bodies.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.472s] copying src/oshconnect/csapi4py/mqtt.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.474s] copying src/oshconnect/csapi4py/default_api_helpers.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.474s] copying src/oshconnect/csapi4py/querymodel.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.480s] copying src/oshconnect/csapi4py/endpoints.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.516s] copying src/oshconnect/csapi4py/constants.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.521s] copying src/oshconnect/csapi4py/con_sys_api.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.540s] copying src/oshconnect/csapi4py/sml.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.548s] copying src/oshconnect/csapi4py/request_wrappers.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.553s] copying src/oshconnect/csapi4py/model_utils.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.553s] copying src/oshconnect/csapi4py/__init__.py -> /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py
+[8.560s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[8.561s]   warnings.warn(
+[8.576s] running install
+[8.578s] running install_lib
+[8.579s] creating /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.581s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/datastore.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.582s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/network_properties.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.588s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/schema_datamodels.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.589s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/geometry.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.589s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/resource_datamodels.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.590s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/api_helpers.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.590s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/encoding.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.591s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/timemanagement.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.591s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/eventbus.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.604s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/oshconnectapi.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.608s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/streamableresource.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.609s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/swe_components.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.609s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/styling.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.609s] creating /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.610s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/request_bodies.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.612s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/mqtt.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.617s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/default_api_helpers.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.618s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/querymodel.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.644s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/endpoints.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.645s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/constants.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.646s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/con_sys_api.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.647s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/sml.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.660s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/request_wrappers.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.661s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/model_utils.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.661s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/csapi4py/__init__.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py
+[8.661s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/__init__.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.662s] copying /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build/lib/oshconnect/api_utils.py -> /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect
+[8.672s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/datastore.py to datastore.cpython-310.pyc
+[8.684s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/network_properties.py to network_properties.cpython-310.pyc
+[8.686s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/schema_datamodels.py to schema_datamodels.cpython-310.pyc
+[8.700s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/geometry.py to geometry.cpython-310.pyc
+[8.700s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/resource_datamodels.py to resource_datamodels.cpython-310.pyc
+[8.710s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/api_helpers.py to api_helpers.cpython-310.pyc
+[8.792s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/encoding.py to encoding.cpython-310.pyc
+[8.793s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/timemanagement.py to timemanagement.cpython-310.pyc
+[8.812s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/eventbus.py to eventbus.cpython-310.pyc
+[8.813s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/oshconnectapi.py to oshconnectapi.cpython-310.pyc
+[8.821s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/streamableresource.py to streamableresource.cpython-310.pyc
+[8.852s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/swe_components.py to swe_components.cpython-310.pyc
+[8.860s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/styling.py to styling.cpython-310.pyc
+[8.861s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/request_bodies.py to request_bodies.cpython-310.pyc
+[8.871s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/mqtt.py to mqtt.cpython-310.pyc
+[8.881s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/default_api_helpers.py to default_api_helpers.cpython-310.pyc
+[8.897s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/querymodel.py to querymodel.cpython-310.pyc
+[8.908s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/endpoints.py to endpoints.cpython-310.pyc
+[8.909s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/constants.py to constants.cpython-310.pyc
+[8.909s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/con_sys_api.py to con_sys_api.cpython-310.pyc
+[8.910s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/sml.py to sml.cpython-310.pyc
+[8.910s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/request_wrappers.py to request_wrappers.cpython-310.pyc
+[8.911s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/model_utils.py to model_utils.cpython-310.pyc
+[8.911s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/csapi4py/__init__.py to __init__.cpython-310.pyc
+[8.912s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/__init__.py to __init__.cpython-310.pyc
+[8.913s] byte-compiling /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect/api_utils.py to api_utils.cpython-310.pyc
+[8.913s] running install_egg_info
+[8.924s] Copying ../../../build/oshconnect_python/oshconnect_python.egg-info to /home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages/oshconnect_python-0.1-py3.10.egg-info
+[8.941s] running install_scripts
+[9.184s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/oshconnect_python/install.log'
+[9.634s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/ros_osh_bridge/oshconnect_python' returned '0': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/oshconnect_python/prefix_override:/home/ubuntu/ros2_osh_ws/install/oshconnect_python/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/oshconnect_python build --build-base /home/ubuntu/ros2_osh_ws/build/oshconnect_python/build install --record /home/ubuntu/ros2_osh_ws/build/oshconnect_python/install.log --single-version-externally-managed

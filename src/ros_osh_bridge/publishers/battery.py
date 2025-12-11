@@ -23,8 +23,6 @@ class BatteryPublisher:
             }
         }
 
-        print("inserting to datastream: ", str(self.datastream))
-
         self.datastream.insert(data)
 
 

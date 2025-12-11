@@ -1,0 +1,37 @@
+[6.925s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/puppy_bringup': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/puppy_bringup/prefix_override:/home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/puppy_bringup build --build-base /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build install --record /home/ubuntu/ros2_osh_ws/build/puppy_bringup/install.log --single-version-externally-managed
+[8.760s] running egg_info
+[8.771s] creating ../../build/puppy_bringup/puppy_bringup.egg-info
+[8.771s] writing ../../build/puppy_bringup/puppy_bringup.egg-info/PKG-INFO
+[8.772s] writing dependency_links to ../../build/puppy_bringup/puppy_bringup.egg-info/dependency_links.txt
+[8.774s] writing entry points to ../../build/puppy_bringup/puppy_bringup.egg-info/entry_points.txt
+[8.775s] writing requirements to ../../build/puppy_bringup/puppy_bringup.egg-info/requires.txt
+[8.776s] writing top-level names to ../../build/puppy_bringup/puppy_bringup.egg-info/top_level.txt
+[8.800s] writing manifest file '../../build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'
+[8.832s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[8.835s]   warnings.warn(
+[8.835s] reading manifest file '../../build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'
+[8.836s] writing manifest file '../../build/puppy_bringup/puppy_bringup.egg-info/SOURCES.txt'
+[8.836s] running build
+[8.836s] running build_py
+[8.837s] creating /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build
+[8.837s] creating /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build/lib
+[8.837s] creating /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build/lib/puppy_bringup
+[8.838s] copying puppy_bringup/__init__.py -> /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build/lib/puppy_bringup
+[8.843s] running install
+[8.843s] running install_lib
+[8.844s] creating /home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup
+[8.844s] copying /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build/lib/puppy_bringup/__init__.py -> /home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup
+[8.845s] byte-compiling /home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup/__init__.py to __init__.cpython-310.pyc
+[8.850s] running install_data
+[8.851s] creating /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/ament_index
+[8.851s] creating /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/ament_index/resource_index
+[8.856s] creating /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/ament_index/resource_index/packages
+[8.856s] copying resource/puppy_bringup -> /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/ament_index/resource_index/packages
+[8.857s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/puppy_bringup
+[8.858s] creating /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/puppy_bringup/launch
+[8.858s] copying launch/start_nodes.launch.py -> /home/ubuntu/ros2_osh_ws/install/puppy_bringup/share/puppy_bringup/launch
+[8.859s] running install_egg_info
+[8.859s] Copying ../../build/puppy_bringup/puppy_bringup.egg-info to /home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages/puppy_bringup-0.0.0-py3.10.egg-info
+[8.859s] running install_scripts
+[8.960s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/puppy_bringup/install.log'
+[9.277s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/puppy_bringup' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/puppy_bringup/prefix_override:/home/ubuntu/ros2_osh_ws/install/puppy_bringup/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/puppy_bringup build --build-base /home/ubuntu/ros2_osh_ws/build/puppy_bringup/build install --record /home/ubuntu/ros2_osh_ws/build/puppy_bringup/install.log --single-version-externally-managed

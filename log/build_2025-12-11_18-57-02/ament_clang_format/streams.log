@@ -1,0 +1,43 @@
+[7.815s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_clang_format': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_clang_format/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_clang_format build --build-base /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build install --record /home/ubuntu/ros2_osh_ws/build/ament_clang_format/install.log --single-version-externally-managed
+[9.941s] running egg_info
+[9.941s] creating ../../../../build/ament_clang_format/ament_clang_format.egg-info
+[9.943s] writing ../../../../build/ament_clang_format/ament_clang_format.egg-info/PKG-INFO
+[9.944s] writing dependency_links to ../../../../build/ament_clang_format/ament_clang_format.egg-info/dependency_links.txt
+[9.945s] writing entry points to ../../../../build/ament_clang_format/ament_clang_format.egg-info/entry_points.txt
+[9.946s] writing requirements to ../../../../build/ament_clang_format/ament_clang_format.egg-info/requires.txt
+[9.947s] writing top-level names to ../../../../build/ament_clang_format/ament_clang_format.egg-info/top_level.txt
+[9.957s] writing manifest file '../../../../build/ament_clang_format/ament_clang_format.egg-info/SOURCES.txt'
+[9.965s] reading manifest file '../../../../build/ament_clang_format/ament_clang_format.egg-info/SOURCES.txt'
+[9.967s] writing manifest file '../../../../build/ament_clang_format/ament_clang_format.egg-info/SOURCES.txt'
+[9.969s] running build
+[9.969s] running build_py
+[9.970s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build
+[9.971s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib
+[9.972s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format
+[9.982s] copying ament_clang_format/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format
+[9.983s] copying ament_clang_format/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format
+[9.995s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format/configuration
+[9.999s] copying ament_clang_format/configuration/.clang-format -> /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format/configuration
+[10.000s] running install
+[10.001s] running install_lib
+[10.001s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[10.002s]   warnings.warn(
+[10.009s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format
+[10.009s] copying /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format
+[10.010s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format/configuration
+[10.010s] copying /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format/configuration/.clang-format -> /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format/configuration
+[10.011s] copying /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build/lib/ament_clang_format/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format
+[10.012s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format/main.py to main.cpython-310.pyc
+[10.029s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format/__init__.py to __init__.cpython-310.pyc
+[10.030s] running install_data
+[10.030s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_clang_format/share/ament_clang_format
+[10.031s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_format/share/ament_index
+[10.031s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_format/share/ament_index/resource_index
+[10.032s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_format/share/ament_index/resource_index/packages
+[10.033s] copying resource/ament_clang_format -> /home/ubuntu/ros2_osh_ws/install/ament_clang_format/share/ament_index/resource_index/packages
+[10.033s] running install_egg_info
+[10.041s] Copying ../../../../build/ament_clang_format/ament_clang_format.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages/ament_clang_format-0.12.14-py3.10.egg-info
+[10.043s] running install_scripts
+[10.273s] Installing ament_clang_format script to /home/ubuntu/ros2_osh_ws/install/ament_clang_format/bin
+[10.297s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_clang_format/install.log'
+[11.194s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_clang_format' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_clang_format/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_clang_format/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_clang_format build --build-base /home/ubuntu/ros2_osh_ws/build/ament_clang_format/build install --record /home/ubuntu/ros2_osh_ws/build/ament_clang_format/install.log --single-version-externally-managed

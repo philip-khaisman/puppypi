@@ -1,0 +1,39 @@
+[9.320s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_clang_tidy': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_clang_tidy build --build-base /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build install --record /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/install.log --single-version-externally-managed
+[11.306s] running egg_info
+[11.314s] creating ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info
+[11.315s] writing ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/PKG-INFO
+[11.315s] writing dependency_links to ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/dependency_links.txt
+[11.316s] writing entry points to ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/entry_points.txt
+[11.316s] writing requirements to ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/requires.txt
+[11.319s] writing top-level names to ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/top_level.txt
+[11.323s] writing manifest file '../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[11.334s] reading manifest file '../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[11.343s] writing manifest file '../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[11.343s] running build
+[11.344s] running build_py
+[11.344s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build
+[11.345s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build/lib
+[11.345s] creating /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[11.346s] copying ament_clang_tidy/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[11.347s] copying ament_clang_tidy/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[11.347s] running install
+[11.351s] running install_lib
+[11.351s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[11.352s]   warnings.warn(
+[11.355s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy
+[11.355s] copying /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy
+[11.356s] copying /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy
+[11.371s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy/main.py to main.cpython-310.pyc
+[11.392s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy/__init__.py to __init__.cpython-310.pyc
+[11.394s] running install_data
+[11.403s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/share/ament_clang_tidy
+[11.404s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/share/ament_index
+[11.404s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/share/ament_index/resource_index
+[11.405s] creating /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/share/ament_index/resource_index/packages
+[11.405s] copying resource/ament_clang_tidy -> /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/share/ament_index/resource_index/packages
+[11.406s] running install_egg_info
+[11.419s] Copying ../../../../build/ament_clang_tidy/ament_clang_tidy.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy-0.12.14-py3.10.egg-info
+[11.421s] running install_scripts
+[11.587s] Installing ament_clang_tidy script to /home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/bin
+[11.592s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/install.log'
+[11.839s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_clang_tidy' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_clang_tidy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_clang_tidy build --build-base /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/build install --record /home/ubuntu/ros2_osh_ws/build/ament_clang_tidy/install.log --single-version-externally-managed

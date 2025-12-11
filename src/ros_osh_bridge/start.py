@@ -7,8 +7,10 @@ from osh_init import OSHConnectInit
 from datastreams.battery import BatteryDatastream
 from datastreams.video import VideoDatastream
 from datastreams.velocity import VelocityDatastream
+from datastreams.position import PositionDatastream
 from publishers.battery import BatteryPublisher
 from publishers.video import VideoPublisher
+from publishers.position import PositionPublisher
 from subscribers.velocity import VelocitySubscriber
 from puppy_control import PuppyControl
 from puppy_control_publisher import PuppyControlPublisher
@@ -52,7 +54,9 @@ def main():
     battery_datastream = BatteryDatastream(osh_connect)
     video_datastream = VideoDatastream(osh_connect)
     velocity_datastream = VelocityDatastream(osh_connect)
+    position_datastream = PositionDatastream(osh_connect)
 
+    # todo don't need any of this. reading velocity from process output
     # initiate control streams
     # puppy_control_publisher = PuppyControlPublisher(ros_client)
     # puppy_control = PuppyControl(osh_connect, puppy_control_publisher)
@@ -65,8 +69,11 @@ def main():
     # battery_publisher = BatteryPublisher(ros_client, battery_datastream)
     # battery_publisher.start()
 
-    video_publisher = VideoPublisher(ros_client, video_datastream)
-    video_publisher.start()
+    # video_publisher = VideoPublisher(ros_client, video_datastream)
+    # video_publisher.start()
+
+    position_publisher = PositionPublisher(ros_client, position_datastream)
+    position_publisher.start()
 
     # velocity_subscriber = VelocitySubscriber(ros_client, velocity_datastream)
     # velocity_subscriber.start()

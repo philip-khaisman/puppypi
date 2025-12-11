@@ -25,8 +25,8 @@ class VideoPublisher:
 
         return (
             struct.pack(">d", timestamp) +
-            # struct.pack(">i", 0) +
-            # struct.pack(">i", len(jpeg_bytes)) +   
+            struct.pack(">i", 0) +
+            struct.pack(">i", len(jpeg_bytes)) +   
             jpeg_bytes                            
         )
 

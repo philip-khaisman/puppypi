@@ -1,0 +1,77 @@
+[6.459s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/gps/nmea_navsat_driver': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/tf_transformations:/home/ubuntu/ros2_osh_ws/install/nmea_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/nmea_msgs LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/nmea_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/prefix_override:/home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/tf_transformations/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/nmea_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/nmea_navsat_driver build --build-base /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build install --record /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/install.log --single-version-externally-managed
+[8.362s] running egg_info
+[8.364s] creating ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info
+[8.365s] writing ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/PKG-INFO
+[8.367s] writing dependency_links to ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/dependency_links.txt
+[8.370s] writing entry points to ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/entry_points.txt
+[8.371s] writing requirements to ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/requires.txt
+[8.376s] writing top-level names to ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/top_level.txt
+[8.384s] writing manifest file '../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/SOURCES.txt'
+[8.412s] reading manifest file '../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/SOURCES.txt'
+[8.424s] writing manifest file '../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info/SOURCES.txt'
+[8.425s] running build
+[8.426s] running build_py
+[8.427s] creating /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build
+[8.427s] creating /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib
+[8.428s] creating /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver
+[8.432s] copying src/libnmea_navsat_driver/parser.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver
+[8.433s] copying src/libnmea_navsat_driver/checksum_utils.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver
+[8.433s] copying src/libnmea_navsat_driver/driver.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver
+[8.434s] copying src/libnmea_navsat_driver/__init__.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver
+[8.434s] creating /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.439s] copying src/libnmea_navsat_driver/nodes/nmea_tcpclient_driver.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.439s] copying src/libnmea_navsat_driver/nodes/nmea_topic_serial_reader.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.440s] copying src/libnmea_navsat_driver/nodes/nmea_topic_driver.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.441s] copying src/libnmea_navsat_driver/nodes/nmea_socket_driver.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.444s] copying src/libnmea_navsat_driver/nodes/nmea_serial_driver.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.444s] copying src/libnmea_navsat_driver/nodes/__init__.py -> /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes
+[8.445s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[8.445s]   warnings.warn(
+[8.446s] running install
+[8.446s] running install_lib
+[8.446s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver
+[8.449s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.449s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes/nmea_tcpclient_driver.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.450s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes/nmea_topic_serial_reader.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.456s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes/nmea_topic_driver.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.457s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes/nmea_socket_driver.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.458s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes/nmea_serial_driver.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.459s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/nodes/__init__.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes
+[8.459s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/parser.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver
+[8.460s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/checksum_utils.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver
+[8.461s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/driver.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver
+[8.461s] copying /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build/lib/libnmea_navsat_driver/__init__.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver
+[8.461s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes/nmea_tcpclient_driver.py to nmea_tcpclient_driver.cpython-310.pyc
+[8.462s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes/nmea_topic_serial_reader.py to nmea_topic_serial_reader.cpython-310.pyc
+[8.462s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes/nmea_topic_driver.py to nmea_topic_driver.cpython-310.pyc
+[8.463s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes/nmea_socket_driver.py to nmea_socket_driver.cpython-310.pyc
+[8.468s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes/nmea_serial_driver.py to nmea_serial_driver.cpython-310.pyc
+[8.472s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/nodes/__init__.py to __init__.cpython-310.pyc
+[8.473s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/parser.py to parser.cpython-310.pyc
+[8.473s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/checksum_utils.py to checksum_utils.cpython-310.pyc
+[8.479s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/driver.py to driver.cpython-310.pyc
+[8.480s] byte-compiling /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/libnmea_navsat_driver/__init__.py to __init__.cpython-310.pyc
+[8.481s] running install_data
+[8.484s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/ament_index
+[8.484s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/ament_index/resource_index
+[8.485s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/ament_index/resource_index/packages
+[8.486s] copying resource/nmea_navsat_driver -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/ament_index/resource_index/packages
+[8.486s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver
+[8.497s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/launch
+[8.504s] copying launch/nmea_tcpclient_driver.launch.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/launch
+[8.505s] copying launch/nmea_socket_driver.launch.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/launch
+[8.512s] copying launch/nmea_serial_driver.launch.py -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/launch
+[8.513s] creating /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/config
+[8.524s] copying config/nmea_serial_driver.yaml -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/config
+[8.525s] copying config/nmea_tcpclient_driver.yaml -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/config
+[8.526s] copying config/nmea_socket_driver.yaml -> /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/share/nmea_navsat_driver/config
+[8.526s] running install_egg_info
+[8.540s] Copying ../../../build/nmea_navsat_driver/nmea_navsat_driver.egg-info to /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages/nmea_navsat_driver-2.0.1-py3.10.egg-info
+[8.549s] running install_scripts
+[8.753s] Installing nmea_serial_driver script to /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/nmea_navsat_driver
+[8.754s] Installing nmea_socket_driver script to /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/nmea_navsat_driver
+[8.757s] Installing nmea_tcpclient_driver script to /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/nmea_navsat_driver
+[8.759s] Installing nmea_topic_driver script to /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/nmea_navsat_driver
+[8.764s] Installing nmea_topic_serial_reader script to /home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/nmea_navsat_driver
+[8.765s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/install.log'
+[10.175s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/gps/nmea_navsat_driver' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/tf_transformations:/home/ubuntu/ros2_osh_ws/install/nmea_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/nmea_msgs LD_LIBRARY_PATH=/home/ubuntu/ros2_osh_ws/install/nmea_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/prefix_override:/home/ubuntu/ros2_osh_ws/install/nmea_navsat_driver/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/tf_transformations/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/nmea_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/nmea_navsat_driver build --build-base /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/build install --record /home/ubuntu/ros2_osh_ws/build/nmea_navsat_driver/install.log --single-version-externally-managed

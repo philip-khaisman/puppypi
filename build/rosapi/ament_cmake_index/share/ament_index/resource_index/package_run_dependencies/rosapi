@@ -1,0 +1,1 @@
+builtin_interfaces;rcl_interfaces;rclpy;ros2action;ros2interface;ros2node;ros2param;ros2service;ros2topic;rosapi_msgs;rosbridge_library;rosidl_adapter;rosidl_runtime_py;ament_cmake_mypy;ament_cmake_pytest;geometry_msgs;rmw_dds_common;sensor_msgs;shape_msgs

@@ -1,0 +1,46 @@
+[7.048s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_flake8': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_flake8/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_flake8 build --build-base /home/ubuntu/ros2_osh_ws/build/ament_flake8/build install --record /home/ubuntu/ros2_osh_ws/build/ament_flake8/install.log --single-version-externally-managed
+[9.421s] running egg_info
+[9.425s] creating ../../../../build/ament_flake8/ament_flake8.egg-info
+[9.426s] writing ../../../../build/ament_flake8/ament_flake8.egg-info/PKG-INFO
+[9.443s] writing dependency_links to ../../../../build/ament_flake8/ament_flake8.egg-info/dependency_links.txt
+[9.443s] writing entry points to ../../../../build/ament_flake8/ament_flake8.egg-info/entry_points.txt
+[9.444s] writing requirements to ../../../../build/ament_flake8/ament_flake8.egg-info/requires.txt
+[9.444s] writing top-level names to ../../../../build/ament_flake8/ament_flake8.egg-info/top_level.txt
+[9.445s] writing manifest file '../../../../build/ament_flake8/ament_flake8.egg-info/SOURCES.txt'
+[9.445s] reading manifest file '../../../../build/ament_flake8/ament_flake8.egg-info/SOURCES.txt'
+[9.448s] writing manifest file '../../../../build/ament_flake8/ament_flake8.egg-info/SOURCES.txt'
+[9.449s] running build
+[9.450s] running build_py
+[9.450s] creating /home/ubuntu/ros2_osh_ws/build/ament_flake8/build
+[9.451s] creating /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib
+[9.452s] creating /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8
+[9.456s] copying ament_flake8/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8
+[9.462s] copying ament_flake8/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8
+[9.462s] copying ament_flake8/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8
+[9.469s] creating /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8/configuration
+[9.470s] copying ament_flake8/configuration/ament_flake8.ini -> /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8/configuration
+[9.470s] running install
+[9.471s] running install_lib
+[9.471s] creating /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8
+[9.472s] copying /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8
+[9.472s] copying /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8
+[9.473s] creating /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8/configuration
+[9.474s] copying /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8/configuration/ament_flake8.ini -> /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8/configuration
+[9.475s] copying /home/ubuntu/ros2_osh_ws/build/ament_flake8/build/lib/ament_flake8/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8
+[9.475s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[9.476s]   warnings.warn(
+[9.476s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8/main.py to main.cpython-310.pyc
+[9.477s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8/pytest_marker.py to pytest_marker.cpython-310.pyc
+[9.478s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8/__init__.py to __init__.cpython-310.pyc
+[9.478s] running install_data
+[9.482s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_flake8/share/ament_flake8
+[9.500s] creating /home/ubuntu/ros2_osh_ws/install/ament_flake8/share/ament_index
+[9.500s] creating /home/ubuntu/ros2_osh_ws/install/ament_flake8/share/ament_index/resource_index
+[9.501s] creating /home/ubuntu/ros2_osh_ws/install/ament_flake8/share/ament_index/resource_index/packages
+[9.501s] copying resource/ament_flake8 -> /home/ubuntu/ros2_osh_ws/install/ament_flake8/share/ament_index/resource_index/packages
+[9.502s] running install_egg_info
+[9.502s] Copying ../../../../build/ament_flake8/ament_flake8.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages/ament_flake8-0.12.14-py3.10.egg-info
+[9.503s] running install_scripts
+[9.588s] Installing ament_flake8 script to /home/ubuntu/ros2_osh_ws/install/ament_flake8/bin
+[9.588s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_flake8/install.log'
+[9.772s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_flake8' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_flake8/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_flake8 build --build-base /home/ubuntu/ros2_osh_ws/build/ament_flake8/build install --record /home/ubuntu/ros2_osh_ws/build/ament_flake8/install.log --single-version-externally-managed

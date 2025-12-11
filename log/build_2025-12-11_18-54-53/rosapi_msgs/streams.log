@@ -1,0 +1,33 @@
+[2.727s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosapi_msgs': /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosapi_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosapi_msgs
+[9.126s] -- The C compiler identification is GNU 11.4.0
+[13.074s] -- The CXX compiler identification is GNU 11.4.0
+[13.279s] -- Detecting C compiler ABI info
+[13.809s] -- Detecting C compiler ABI info - done
+[13.832s] -- Check for working C compiler: /usr/bin/cc - skipped
+[13.837s] -- Detecting C compile features
+[13.857s] -- Detecting C compile features - done
+[13.922s] -- Detecting CXX compiler ABI info
+[14.274s] -- Detecting CXX compiler ABI info - done
+[14.310s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[14.311s] -- Detecting CXX compile features
+[14.313s] -- Detecting CXX compile features - done
+[14.435s] [31mCMake Error at CMakeLists.txt:4 (find_package):
+[14.436s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[14.436s]   has asked CMake to find a package configuration file provided by
+[14.437s]   "ament_cmake", but CMake did not find one.
+[14.438s] 
+[14.438s]   Could not find a package configuration file provided by "ament_cmake" with
+[14.439s]   any of the following names:
+[14.440s] 
+[14.441s]     ament_cmakeConfig.cmake
+[14.441s]     ament_cmake-config.cmake
+[14.442s] 
+[14.442s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[14.443s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[14.443s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[14.443s]   has been installed.
+[14.444s] 
+[14.444s] [0m
+[14.445s] -- Configuring incomplete, errors occurred!
+[14.446s] See also "/home/ubuntu/ros2_osh_ws/build/rosapi_msgs/CMakeFiles/CMakeOutput.log".
+[14.448s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosapi_msgs' returned '1': /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosapi_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosapi_msgs

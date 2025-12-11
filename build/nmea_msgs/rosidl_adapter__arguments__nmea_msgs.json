@@ -1,0 +1,15 @@
+{
+  "package_name": "nmea_msgs",
+  "non_idl_tuples": [
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Sentence.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gpgga.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gpgsa.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gpgst.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gpgsv.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/GpgsvSatellite.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gprmc.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gpvtg.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gpzda.msg",
+    "/home/ubuntu/ros2_osh_ws/src/gps/nmea_msgs:msg/Gphdt.msg"
+  ]
+}

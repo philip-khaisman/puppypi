@@ -1,0 +1,51 @@
+[8.913s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/hello_world': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/hello_world/prefix_override:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/hello_world build --build-base /home/ubuntu/ros2_osh_ws/build/hello_world/build install --record /home/ubuntu/ros2_osh_ws/build/hello_world/install.log --single-version-externally-managed
+[10.960s] running egg_info
+[10.960s] creating ../../build/hello_world/hello_world.egg-info
+[10.961s] writing ../../build/hello_world/hello_world.egg-info/PKG-INFO
+[10.983s] writing dependency_links to ../../build/hello_world/hello_world.egg-info/dependency_links.txt
+[10.984s] writing entry points to ../../build/hello_world/hello_world.egg-info/entry_points.txt
+[10.984s] writing requirements to ../../build/hello_world/hello_world.egg-info/requires.txt
+[10.984s] writing top-level names to ../../build/hello_world/hello_world.egg-info/top_level.txt
+[11.007s] writing manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'
+[11.028s] reading manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'
+[11.033s] writing manifest file '../../build/hello_world/hello_world.egg-info/SOURCES.txt'
+[11.036s] running build
+[11.036s] running build_py
+[11.037s] creating /home/ubuntu/ros2_osh_ws/build/hello_world/build
+[11.037s] creating /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib
+[11.038s] creating /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world
+[11.040s] copying hello_world/osh_puppy_bridge.py -> /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world
+[11.044s] copying hello_world/battery_listener.py -> /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world
+[11.045s] copying hello_world/hello_world_listener.py -> /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world
+[11.045s] copying hello_world/hello_world_talker.py -> /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world
+[11.051s] copying hello_world/__init__.py -> /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world
+[11.052s] running install
+[11.052s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[11.053s]   warnings.warn(
+[11.053s] running install_lib
+[11.061s] creating /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world
+[11.062s] copying /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world/osh_puppy_bridge.py -> /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world
+[11.062s] copying /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world/battery_listener.py -> /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world
+[11.063s] copying /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world/hello_world_listener.py -> /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world
+[11.063s] copying /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world/hello_world_talker.py -> /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world
+[11.067s] copying /home/ubuntu/ros2_osh_ws/build/hello_world/build/lib/hello_world/__init__.py -> /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world
+[11.069s] byte-compiling /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world/osh_puppy_bridge.py to osh_puppy_bridge.cpython-310.pyc
+[11.073s] byte-compiling /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world/battery_listener.py to battery_listener.cpython-310.pyc
+[11.076s] byte-compiling /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world/hello_world_listener.py to hello_world_listener.cpython-310.pyc
+[11.079s] byte-compiling /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world/hello_world_talker.py to hello_world_talker.cpython-310.pyc
+[11.082s] byte-compiling /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world/__init__.py to __init__.cpython-310.pyc
+[11.088s] running install_data
+[11.094s] creating /home/ubuntu/ros2_osh_ws/install/hello_world/share/ament_index
+[11.095s] creating /home/ubuntu/ros2_osh_ws/install/hello_world/share/ament_index/resource_index
+[11.097s] creating /home/ubuntu/ros2_osh_ws/install/hello_world/share/ament_index/resource_index/packages
+[11.098s] copying resource/hello_world -> /home/ubuntu/ros2_osh_ws/install/hello_world/share/ament_index/resource_index/packages
+[11.104s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/hello_world/share/hello_world
+[11.104s] running install_egg_info
+[11.135s] Copying ../../build/hello_world/hello_world.egg-info to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages/hello_world-0.0.0-py3.10.egg-info
+[11.141s] running install_scripts
+[11.295s] Installing battery_listen script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[11.301s] Installing hello_world_listen script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[11.306s] Installing hello_world_talk script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[11.309s] Installing osh_puppy_bridge script to /home/ubuntu/ros2_osh_ws/install/hello_world/lib/hello_world
+[11.312s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/hello_world/install.log'
+[11.636s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/hello_world' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/hello_world/prefix_override:/home/ubuntu/ros2_osh_ws/install/hello_world/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/hello_world build --build-base /home/ubuntu/ros2_osh_ws/build/hello_world/build install --record /home/ubuntu/ros2_osh_ws/build/hello_world/install.log --single-version-externally-managed

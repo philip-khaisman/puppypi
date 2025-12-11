@@ -1,0 +1,42 @@
+[8.983s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_xmllint': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_xmllint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_xmllint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_xmllint/install.log --single-version-externally-managed
+[11.520s] running egg_info
+[11.539s] creating ../../../../build/ament_xmllint/ament_xmllint.egg-info
+[11.540s] writing ../../../../build/ament_xmllint/ament_xmllint.egg-info/PKG-INFO
+[11.541s] writing dependency_links to ../../../../build/ament_xmllint/ament_xmllint.egg-info/dependency_links.txt
+[11.541s] writing entry points to ../../../../build/ament_xmllint/ament_xmllint.egg-info/entry_points.txt
+[11.542s] writing requirements to ../../../../build/ament_xmllint/ament_xmllint.egg-info/requires.txt
+[11.542s] writing top-level names to ../../../../build/ament_xmllint/ament_xmllint.egg-info/top_level.txt
+[11.576s] writing manifest file '../../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[11.599s] reading manifest file '../../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[11.608s] writing manifest file '../../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[11.620s] running build
+[11.624s] running build_py
+[11.625s] creating /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build
+[11.632s] creating /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib
+[11.637s] creating /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint
+[11.640s] copying ament_xmllint/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint
+[11.675s] copying ament_xmllint/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint
+[11.679s] copying ament_xmllint/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint
+[11.686s] running install
+[11.695s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[11.698s]   warnings.warn(
+[11.701s] running install_lib
+[11.706s] creating /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[11.707s] copying /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[11.707s] copying /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[11.740s] copying /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build/lib/ament_xmllint/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[11.741s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint/main.py to main.cpython-310.pyc
+[11.741s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint/pytest_marker.py to pytest_marker.cpython-310.pyc
+[11.742s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint/__init__.py to __init__.cpython-310.pyc
+[11.745s] running install_data
+[11.747s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_xmllint/share/ament_xmllint
+[11.753s] creating /home/ubuntu/ros2_osh_ws/install/ament_xmllint/share/ament_index
+[11.754s] creating /home/ubuntu/ros2_osh_ws/install/ament_xmllint/share/ament_index/resource_index
+[11.755s] creating /home/ubuntu/ros2_osh_ws/install/ament_xmllint/share/ament_index/resource_index/packages
+[11.767s] copying resource/ament_xmllint -> /home/ubuntu/ros2_osh_ws/install/ament_xmllint/share/ament_index/resource_index/packages
+[11.768s] running install_egg_info
+[11.769s] Copying ../../../../build/ament_xmllint/ament_xmllint.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint-0.12.14-py3.10.egg-info
+[11.769s] running install_scripts
+[11.853s] Installing ament_xmllint script to /home/ubuntu/ros2_osh_ws/install/ament_xmllint/bin
+[11.854s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_xmllint/install.log'
+[12.300s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_xmllint' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_xmllint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_xmllint/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_xmllint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_xmllint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_xmllint/install.log --single-version-externally-managed

@@ -1,0 +1,42 @@
+[13.129s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_cpplint': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_cpplint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_cpplint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_cpplint/install.log --single-version-externally-managed
+[17.706s] running egg_info
+[17.719s] creating ../../../../build/ament_cpplint/ament_cpplint.egg-info
+[17.719s] writing ../../../../build/ament_cpplint/ament_cpplint.egg-info/PKG-INFO
+[17.724s] writing dependency_links to ../../../../build/ament_cpplint/ament_cpplint.egg-info/dependency_links.txt
+[17.725s] writing entry points to ../../../../build/ament_cpplint/ament_cpplint.egg-info/entry_points.txt
+[17.726s] writing requirements to ../../../../build/ament_cpplint/ament_cpplint.egg-info/requires.txt
+[17.727s] writing top-level names to ../../../../build/ament_cpplint/ament_cpplint.egg-info/top_level.txt
+[17.744s] writing manifest file '../../../../build/ament_cpplint/ament_cpplint.egg-info/SOURCES.txt'
+[17.764s] reading manifest file '../../../../build/ament_cpplint/ament_cpplint.egg-info/SOURCES.txt'
+[17.783s] writing manifest file '../../../../build/ament_cpplint/ament_cpplint.egg-info/SOURCES.txt'
+[17.783s] running build
+[17.784s] running build_py
+[17.784s] creating /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build
+[17.785s] creating /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib
+[17.785s] creating /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint
+[17.786s] copying ament_cpplint/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint
+[17.798s] copying ament_cpplint/cpplint.py -> /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint
+[17.799s] copying ament_cpplint/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint
+[17.799s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[17.800s]   warnings.warn(
+[17.801s] running install
+[17.801s] running install_lib
+[17.803s] creating /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint
+[17.808s] copying /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint
+[17.809s] copying /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint/cpplint.py -> /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint
+[17.811s] copying /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build/lib/ament_cpplint/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint
+[17.819s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint/main.py to main.cpython-310.pyc
+[17.841s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint/cpplint.py to cpplint.cpython-310.pyc
+[18.083s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint/__init__.py to __init__.cpython-310.pyc
+[18.083s] running install_data
+[18.101s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_cpplint/share/ament_cpplint
+[18.102s] creating /home/ubuntu/ros2_osh_ws/install/ament_cpplint/share/ament_index
+[18.103s] creating /home/ubuntu/ros2_osh_ws/install/ament_cpplint/share/ament_index/resource_index
+[18.104s] creating /home/ubuntu/ros2_osh_ws/install/ament_cpplint/share/ament_index/resource_index/packages
+[18.105s] copying resource/ament_cpplint -> /home/ubuntu/ros2_osh_ws/install/ament_cpplint/share/ament_index/resource_index/packages
+[18.106s] running install_egg_info
+[18.119s] Copying ../../../../build/ament_cpplint/ament_cpplint.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages/ament_cpplint-0.12.14-py3.10.egg-info
+[18.128s] running install_scripts
+[18.341s] Installing ament_cpplint script to /home/ubuntu/ros2_osh_ws/install/ament_cpplint/bin
+[18.347s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_cpplint/install.log'
+[18.581s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_cpplint' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright:/home/ubuntu/ros2_osh_ws/install/ament_pep257:/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_copyright/bin:/home/ubuntu/ros2_osh_ws/install/ament_pep257/bin:/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_cpplint/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_cpplint/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_copyright/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_cpplint build --build-base /home/ubuntu/ros2_osh_ws/build/ament_cpplint/build install --record /home/ubuntu/ros2_osh_ws/build/ament_cpplint/install.log --single-version-externally-managed

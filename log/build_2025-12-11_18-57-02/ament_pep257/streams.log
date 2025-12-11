@@ -1,0 +1,42 @@
+[6.574s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pep257': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pep257/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pep257 build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pep257/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pep257/install.log --single-version-externally-managed
+[8.276s] running egg_info
+[8.281s] creating ../../../../build/ament_pep257/ament_pep257.egg-info
+[8.283s] writing ../../../../build/ament_pep257/ament_pep257.egg-info/PKG-INFO
+[8.284s] writing dependency_links to ../../../../build/ament_pep257/ament_pep257.egg-info/dependency_links.txt
+[8.285s] writing entry points to ../../../../build/ament_pep257/ament_pep257.egg-info/entry_points.txt
+[8.287s] writing requirements to ../../../../build/ament_pep257/ament_pep257.egg-info/requires.txt
+[8.288s] writing top-level names to ../../../../build/ament_pep257/ament_pep257.egg-info/top_level.txt
+[8.312s] writing manifest file '../../../../build/ament_pep257/ament_pep257.egg-info/SOURCES.txt'
+[8.316s] reading manifest file '../../../../build/ament_pep257/ament_pep257.egg-info/SOURCES.txt'
+[8.319s] writing manifest file '../../../../build/ament_pep257/ament_pep257.egg-info/SOURCES.txt'
+[8.324s] running build
+[8.325s] running build_py
+[8.325s] creating /home/ubuntu/ros2_osh_ws/build/ament_pep257/build
+[8.326s] creating /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib
+[8.326s] creating /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257
+[8.326s] copying ament_pep257/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257
+[8.327s] copying ament_pep257/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257
+[8.328s] copying ament_pep257/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257
+[8.328s] running install
+[8.329s] running install_lib
+[8.329s] creating /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257
+[8.330s] copying /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257
+[8.330s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[8.330s]   warnings.warn(
+[8.331s] copying /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257
+[8.331s] copying /home/ubuntu/ros2_osh_ws/build/ament_pep257/build/lib/ament_pep257/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257
+[8.332s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257/main.py to main.cpython-310.pyc
+[8.334s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257/pytest_marker.py to pytest_marker.cpython-310.pyc
+[8.335s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257/__init__.py to __init__.cpython-310.pyc
+[8.336s] running install_data
+[8.338s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_pep257/share/ament_pep257
+[8.339s] creating /home/ubuntu/ros2_osh_ws/install/ament_pep257/share/ament_index
+[8.339s] creating /home/ubuntu/ros2_osh_ws/install/ament_pep257/share/ament_index/resource_index
+[8.340s] creating /home/ubuntu/ros2_osh_ws/install/ament_pep257/share/ament_index/resource_index/packages
+[8.340s] copying resource/ament_pep257 -> /home/ubuntu/ros2_osh_ws/install/ament_pep257/share/ament_index/resource_index/packages
+[8.340s] running install_egg_info
+[8.346s] Copying ../../../../build/ament_pep257/ament_pep257.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages/ament_pep257-0.12.14-py3.10.egg-info
+[8.351s] running install_scripts
+[8.515s] Installing ament_pep257 script to /home/ubuntu/ros2_osh_ws/install/ament_pep257/bin
+[8.520s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_pep257/install.log'
+[8.692s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pep257' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pep257/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pep257/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pep257 build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pep257/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pep257/install.log --single-version-externally-managed

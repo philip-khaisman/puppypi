@@ -1,0 +1,6 @@
+Invoking command in '/home/ubuntu/ros2_osh_ws/build/ament_lint_auto': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_lint_auto -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/ament_lint_auto
+Invoked command in '/home/ubuntu/ros2_osh_ws/build/ament_lint_auto' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_lint_auto -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/ament_lint_auto
+Invoking command in '/home/ubuntu/ros2_osh_ws/build/ament_lint_auto': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/ament_lint_auto -- -j4 -l4
+Invoked command in '/home/ubuntu/ros2_osh_ws/build/ament_lint_auto' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/ament_lint_auto -- -j4 -l4
+Invoking command in '/home/ubuntu/ros2_osh_ws/build/ament_lint_auto': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/ament_lint_auto
+Invoked command in '/home/ubuntu/ros2_osh_ws/build/ament_lint_auto' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/ament_lint_auto

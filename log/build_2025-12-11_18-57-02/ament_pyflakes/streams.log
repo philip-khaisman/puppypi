@@ -1,0 +1,39 @@
+[6.991s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pyflakes': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pyflakes/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pyflakes build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/install.log --single-version-externally-managed
+[9.053s] running egg_info
+[9.059s] creating ../../../../build/ament_pyflakes/ament_pyflakes.egg-info
+[9.063s] writing ../../../../build/ament_pyflakes/ament_pyflakes.egg-info/PKG-INFO
+[9.064s] writing dependency_links to ../../../../build/ament_pyflakes/ament_pyflakes.egg-info/dependency_links.txt
+[9.065s] writing entry points to ../../../../build/ament_pyflakes/ament_pyflakes.egg-info/entry_points.txt
+[9.070s] writing requirements to ../../../../build/ament_pyflakes/ament_pyflakes.egg-info/requires.txt
+[9.071s] writing top-level names to ../../../../build/ament_pyflakes/ament_pyflakes.egg-info/top_level.txt
+[9.082s] writing manifest file '../../../../build/ament_pyflakes/ament_pyflakes.egg-info/SOURCES.txt'
+[9.095s] reading manifest file '../../../../build/ament_pyflakes/ament_pyflakes.egg-info/SOURCES.txt'
+[9.122s] writing manifest file '../../../../build/ament_pyflakes/ament_pyflakes.egg-info/SOURCES.txt'
+[9.123s] running build
+[9.124s] running build_py
+[9.124s] creating /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build
+[9.125s] creating /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build/lib
+[9.129s] creating /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build/lib/ament_pyflakes
+[9.130s] copying ament_pyflakes/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build/lib/ament_pyflakes
+[9.131s] copying ament_pyflakes/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build/lib/ament_pyflakes
+[9.132s] running install
+[9.140s] running install_lib
+[9.141s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[9.142s]   warnings.warn(
+[9.146s] creating /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes
+[9.147s] copying /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build/lib/ament_pyflakes/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes
+[9.149s] copying /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build/lib/ament_pyflakes/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes
+[9.154s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes/main.py to main.cpython-310.pyc
+[9.160s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes/__init__.py to __init__.cpython-310.pyc
+[9.163s] running install_data
+[9.167s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/share/ament_pyflakes
+[9.174s] creating /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/share/ament_index
+[9.175s] creating /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/share/ament_index/resource_index
+[9.175s] creating /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/share/ament_index/resource_index/packages
+[9.176s] copying resource/ament_pyflakes -> /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/share/ament_index/resource_index/packages
+[9.176s] running install_egg_info
+[9.187s] Copying ../../../../build/ament_pyflakes/ament_pyflakes.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes-0.12.14-py3.10.egg-info
+[9.194s] running install_scripts
+[9.312s] Installing ament_pyflakes script to /home/ubuntu/ros2_osh_ws/install/ament_pyflakes/bin
+[9.322s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_pyflakes/install.log'
+[9.804s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pyflakes' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pyflakes/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pyflakes/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pyflakes build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pyflakes/install.log --single-version-externally-managed

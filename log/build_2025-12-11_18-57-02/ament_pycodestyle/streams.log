@@ -1,0 +1,43 @@
+[7.198s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pycodestyle': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pycodestyle build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/install.log --single-version-externally-managed
+[8.664s] running egg_info
+[8.664s] creating ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info
+[8.665s] writing ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/PKG-INFO
+[8.665s] writing dependency_links to ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/dependency_links.txt
+[8.666s] writing entry points to ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/entry_points.txt
+[8.666s] writing requirements to ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/requires.txt
+[8.666s] writing top-level names to ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/top_level.txt
+[8.730s] writing manifest file '../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/SOURCES.txt'
+[8.736s] reading manifest file '../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/SOURCES.txt'
+[8.741s] writing manifest file '../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info/SOURCES.txt'
+[8.749s] running build
+[8.749s] running build_py
+[8.750s] creating /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build
+[8.752s] creating /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib
+[8.754s] creating /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle
+[8.755s] copying ament_pycodestyle/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle
+[8.756s] copying ament_pycodestyle/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle
+[8.756s] creating /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle/configuration
+[8.759s] copying ament_pycodestyle/configuration/ament_pycodestyle.ini -> /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle/configuration
+[8.760s] running install
+[8.769s] running install_lib
+[8.770s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[8.770s]   warnings.warn(
+[8.786s] creating /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle
+[8.787s] copying /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle
+[8.787s] creating /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle/configuration
+[8.790s] copying /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle/configuration/ament_pycodestyle.ini -> /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle/configuration
+[8.790s] copying /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build/lib/ament_pycodestyle/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle
+[8.797s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle/main.py to main.cpython-310.pyc
+[8.802s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle/__init__.py to __init__.cpython-310.pyc
+[8.803s] running install_data
+[8.811s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/share/ament_pycodestyle
+[8.818s] creating /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/share/ament_index
+[8.834s] creating /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/share/ament_index/resource_index
+[8.835s] creating /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/share/ament_index/resource_index/packages
+[8.836s] copying resource/ament_pycodestyle -> /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/share/ament_index/resource_index/packages
+[8.836s] running install_egg_info
+[8.841s] Copying ../../../../build/ament_pycodestyle/ament_pycodestyle.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages/ament_pycodestyle-0.12.14-py3.10.egg-info
+[8.853s] running install_scripts
+[9.001s] Installing ament_pycodestyle script to /home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/bin
+[9.008s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/install.log'
+[10.055s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_pycodestyle' returned '0': PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_pycodestyle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_pycodestyle build --build-base /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/build install --record /home/ubuntu/ros2_osh_ws/build/ament_pycodestyle/install.log --single-version-externally-managed

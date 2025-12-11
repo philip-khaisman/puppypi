@@ -1,0 +1,253 @@
+[0.681s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosbridge_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs
+[0.997s] -- The C compiler identification is GNU 11.4.0
+[1.294s] -- The CXX compiler identification is GNU 11.4.0
+[1.318s] -- Detecting C compiler ABI info
+[1.663s] -- Detecting C compiler ABI info - done
+[1.692s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.696s] -- Detecting C compile features
+[1.707s] -- Detecting C compile features - done
+[1.720s] -- Detecting CXX compiler ABI info
+[2.090s] -- Detecting CXX compiler ABI info - done
+[2.134s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.139s] -- Detecting CXX compile features
+[2.140s] -- Detecting CXX compile features - done
+[2.142s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.990s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.530s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[3.687s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.710s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.751s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.818s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.919s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.015s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[5.806s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[7.958s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.654s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.772s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[8.779s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[8.922s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[8.928s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[8.939s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[8.941s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[9.038s] -- Found PythonExtra: .so  
+[9.356s] -- Configuring done
+[9.512s] -- Generating done
+[9.530s] -- Build files have been written to: /home/ubuntu/ros2_osh_ws/build/rosbridge_msgs
+[9.676s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_osh_ws/src/rosbridge/rosbridge_suite/rosbridge_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs
+[9.686s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/rosbridge_msgs -- -j4 -l4
+[9.894s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[12.242s] [  5%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_generator_c.dir/rosidl_generator_c/rosbridge_msgs/msg/detail/connected_client__functions.c.o[0m
+[12.556s] [  7%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_generator_c.dir/rosidl_generator_c/rosbridge_msgs/msg/detail/connected_clients__functions.c.o[0m
+[12.889s] [ 10%] [32m[1mLinking C shared library librosbridge_msgs__rosidl_generator_c.so[0m
+[13.164s] [ 10%] Built target rosbridge_msgs__rosidl_generator_c
+[13.314s] [ 10%] Built target ament_cmake_python_copy_rosbridge_msgs
+[13.364s] [ 12%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[15.521s] [ 15%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosbridge_msgs/msg/detail/connected_client__type_support_c.cpp.o[0m
+[18.200s] [ 17%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosbridge_msgs/msg/detail/connected_clients__type_support_c.cpp.o[0m
+[20.890s] [ 20%] [32m[1mLinking CXX shared library librosbridge_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[21.289s] [ 20%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_c
+[21.346s] [ 23%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[23.667s] [ 25%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rosbridge_msgs/msg/detail/connected_client__type_support.c.o[0m
+[23.978s] [ 28%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rosbridge_msgs/msg/detail/connected_clients__type_support.c.o[0m
+[24.289s] [ 30%] [32m[1mLinking C shared library librosbridge_msgs__rosidl_typesupport_introspection_c.so[0m
+[24.535s] [ 30%] Built target rosbridge_msgs__rosidl_typesupport_introspection_c
+[26.865s] running egg_info
+[26.868s] creating rosbridge_msgs.egg-info
+[26.871s] writing rosbridge_msgs.egg-info/PKG-INFO
+[26.874s] writing dependency_links to rosbridge_msgs.egg-info/dependency_links.txt
+[26.878s] writing top-level names to rosbridge_msgs.egg-info/top_level.txt
+[26.885s] writing manifest file 'rosbridge_msgs.egg-info/SOURCES.txt'
+[26.902s] reading manifest file 'rosbridge_msgs.egg-info/SOURCES.txt'
+[26.903s] writing manifest file 'rosbridge_msgs.egg-info/SOURCES.txt'
+[27.111s] [ 30%] Built target ament_cmake_python_build_rosbridge_msgs_egg
+[27.176s] [ 33%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[28.893s] [ 35%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rosbridge_msgs/msg/connected_client__type_support.cpp.o[0m
+[29.127s] [ 38%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rosbridge_msgs/msg/connected_clients__type_support.cpp.o[0m
+[29.297s] [ 41%] [32m[1mLinking CXX shared library librosbridge_msgs__rosidl_typesupport_c.so[0m
+[29.560s] [ 41%] Built target rosbridge_msgs__rosidl_typesupport_c
+[29.656s] [ 43%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[31.566s] [ 43%] Built target rosbridge_msgs__cpp
+[31.603s] [ 46%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[33.166s] [ 48%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rosbridge_msgs/msg/detail/connected_client__type_support.cpp.o[0m
+[35.704s] [ 51%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rosbridge_msgs/msg/detail/connected_clients__type_support.cpp.o[0m
+[38.915s] [ 53%] [32m[1mLinking CXX shared library librosbridge_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[39.359s] [ 53%] Built target rosbridge_msgs__rosidl_typesupport_introspection_cpp
+[39.436s] [ 56%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[41.639s] [ 58%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rosbridge_msgs/msg/detail/dds_fastrtps/connected_client__type_support.cpp.o[0m
+[44.513s] [ 61%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rosbridge_msgs/msg/detail/dds_fastrtps/connected_clients__type_support.cpp.o[0m
+[47.870s] [ 64%] [32m[1mLinking CXX shared library librosbridge_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[48.307s] [ 64%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_cpp
+[48.353s] [ 66%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[50.105s] [ 69%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rosbridge_msgs/msg/connected_client__type_support.cpp.o[0m
+[51.964s] [ 71%] [32mBuilding CXX object CMakeFiles/rosbridge_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rosbridge_msgs/msg/connected_clients__type_support.cpp.o[0m
+[53.850s] [ 74%] [32m[1mLinking CXX shared library librosbridge_msgs__rosidl_typesupport_cpp.so[0m
+[54.075s] [ 74%] Built target rosbridge_msgs__rosidl_typesupport_cpp
+[54.199s] [ 74%] Built target rosbridge_msgs
+[54.309s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[56.837s] [ 76%] Built target rosbridge_msgs__py
+[56.932s] [ 79%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_generator_py.dir/rosidl_generator_py/rosbridge_msgs/msg/_connected_client_s.c.o[0m
+[58.559s] [ 82%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_generator_py.dir/rosidl_generator_py/rosbridge_msgs/msg/_connected_clients_s.c.o[0m
+[59.189s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/rosbridge_msgs/librosbridge_msgs__rosidl_generator_py.so[0m
+[59.516s] [ 84%] Built target rosbridge_msgs__rosidl_generator_py
+[59.734s] [ 87%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rosbridge_msgs/_rosbridge_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[60.375s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[60.673s] [ 89%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_c__pyext
+[60.791s] [ 92%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rosbridge_msgs/_rosbridge_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[61.450s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[61.708s] [ 94%] Built target rosbridge_msgs__rosidl_typesupport_c__pyext
+[61.867s] [ 97%] [32mBuilding C object CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rosbridge_msgs/_rosbridge_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[62.451s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[62.809s] [100%] Built target rosbridge_msgs__rosidl_typesupport_introspection_c__pyext
+[62.869s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_osh_ws/build/rosbridge_msgs -- -j4 -l4
+[63.407s] Invoking command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/rosbridge_msgs
+[63.485s] -- Install configuration: ""
+[63.489s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/ament_index/resource_index/rosidl_interfaces/rosbridge_msgs
+[63.491s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs
+[63.495s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg
+[63.495s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/rosidl_generator_c__visibility_control.h
+[63.502s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/connected_client.h
+[63.503s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/connected_clients.h
+[63.503s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail
+[63.504s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__functions.h
+[63.505s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__type_support.h
+[63.510s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__functions.c
+[63.511s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__functions.c
+[63.512s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__struct.h
+[63.512s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__type_support.h
+[63.513s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__functions.h
+[63.513s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__struct.h
+[63.517s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/library_path.sh
+[63.518s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/library_path.dsv
+[63.520s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_generator_c.so
+[63.520s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_generator_c.so" to ""
+[63.521s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs
+[63.521s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg
+[63.522s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[63.522s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail
+[63.523s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__rosidl_typesupport_fastrtps_c.h
+[63.523s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__rosidl_typesupport_fastrtps_c.h
+[63.531s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_fastrtps_c.so
+[63.532s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[63.532s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs
+[63.533s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg
+[63.538s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/connected_client.hpp
+[63.538s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail
+[63.539s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__struct.hpp
+[63.539s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__traits.hpp
+[63.540s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__traits.hpp
+[63.540s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__builder.hpp
+[63.540s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__builder.hpp
+[63.541s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__struct.hpp
+[63.541s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/connected_clients.hpp
+[63.546s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs
+[63.547s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg
+[63.548s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[63.548s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail
+[63.549s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/dds_fastrtps
+[63.549s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__rosidl_typesupport_fastrtps_cpp.hpp
+[63.555s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__rosidl_typesupport_fastrtps_cpp.hpp
+[63.555s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_fastrtps_cpp.so
+[63.556s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[63.556s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs
+[63.557s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg
+[63.557s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[63.563s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail
+[63.563s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__rosidl_typesupport_introspection_c.h
+[63.564s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__rosidl_typesupport_introspection_c.h
+[63.564s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__type_support.c
+[63.565s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__type_support.c
+[63.566s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_introspection_c.so
+[63.567s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_introspection_c.so" to ""
+[63.567s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_c.so
+[63.575s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_c.so" to ""
+[63.582s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs
+[63.582s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg
+[63.583s] -- Up-to-date: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail
+[63.591s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__type_support.cpp
+[63.592s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__type_support.cpp
+[63.594s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_clients__rosidl_typesupport_introspection_cpp.hpp
+[63.595s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/include/rosbridge_msgs/rosbridge_msgs/msg/detail/connected_client__rosidl_typesupport_introspection_cpp.hpp
+[63.602s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_introspection_cpp.so
+[63.602s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[63.603s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_cpp.so
+[63.604s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_typesupport_cpp.so" to ""
+[63.604s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/pythonpath.sh
+[63.611s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/pythonpath.dsv
+[63.611s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs-2.0.4-py3.10.egg-info
+[63.612s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs-2.0.4-py3.10.egg-info/SOURCES.txt
+[63.612s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs-2.0.4-py3.10.egg-info/dependency_links.txt
+[63.613s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs-2.0.4-py3.10.egg-info/top_level.txt
+[63.615s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs-2.0.4-py3.10.egg-info/PKG-INFO
+[63.626s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs
+[63.627s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[63.628s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[63.628s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/_rosbridge_msgs_s.ep.rosidl_typesupport_c.c
+[63.629s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg
+[63.629s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/_connected_clients.py
+[63.630s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/_connected_clients_s.c
+[63.631s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/_connected_client.py
+[63.631s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/_connected_client_s.c
+[63.632s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/__init__.py
+[63.633s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/_rosbridge_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[63.633s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[63.638s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/_rosbridge_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[63.639s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/librosbridge_msgs__rosidl_generator_py.so
+[63.640s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/__init__.py
+[63.922s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs'...
+[63.927s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/__init__.py'...
+[63.928s] Listing '/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg'...
+[63.928s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/__init__.py'...
+[63.929s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/_connected_client.py'...
+[63.929s] Compiling '/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/msg/_connected_clients.py'...
+[63.946s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[63.947s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[63.954s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[63.955s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[63.962s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[63.963s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/local/lib/python3.10/dist-packages/rosbridge_msgs/rosbridge_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[63.975s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_generator_py.so
+[63.982s] -- Set runtime path of "/home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/lib/librosbridge_msgs__rosidl_generator_py.so" to ""
+[63.998s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/msg/ConnectedClient.idl
+[63.999s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/msg/ConnectedClients.idl
+[64.000s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/msg/ConnectedClient.msg
+[64.001s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/msg/ConnectedClients.msg
+[64.001s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/ament_index/resource_index/package_run_dependencies/rosbridge_msgs
+[64.002s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/ament_index/resource_index/parent_prefix_path/rosbridge_msgs
+[64.003s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/ament_prefix_path.sh
+[64.010s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/ament_prefix_path.dsv
+[64.010s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/path.sh
+[64.011s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/environment/path.dsv
+[64.026s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/local_setup.bash
+[64.030s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/local_setup.sh
+[64.030s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/local_setup.zsh
+[64.031s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/local_setup.dsv
+[64.032s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/package.dsv
+[64.032s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/ament_index/resource_index/packages/rosbridge_msgs
+[64.033s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_generator_cExport.cmake
+[64.033s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_generator_cExport-noconfig.cmake
+[64.039s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[64.039s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[64.040s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_generator_cppExport.cmake
+[64.041s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[64.041s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[64.047s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_introspection_cExport.cmake
+[64.049s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[64.049s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_cExport.cmake
+[64.051s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[64.052s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[64.052s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[64.053s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_cppExport.cmake
+[64.053s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[64.055s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_generator_pyExport.cmake
+[64.056s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/export_rosbridge_msgs__rosidl_generator_pyExport-noconfig.cmake
+[64.057s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosidl_cmake-extras.cmake
+[64.058s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[64.059s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[64.059s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[64.060s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[64.060s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[64.061s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[64.061s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgsConfig.cmake
+[64.061s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/cmake/rosbridge_msgsConfig-version.cmake
+[64.062s] -- Installing: /home/ubuntu/ros2_osh_ws/install/rosbridge_msgs/share/rosbridge_msgs/package.xml
+[64.073s] Invoked command in '/home/ubuntu/ros2_osh_ws/build/rosbridge_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_osh_ws/build/rosbridge_msgs

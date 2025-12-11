@@ -1,0 +1,46 @@
+[16.148s] Invoking command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_mypy': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_mypy/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_mypy build --build-base /home/ubuntu/ros2_osh_ws/build/ament_mypy/build install --record /home/ubuntu/ros2_osh_ws/build/ament_mypy/install.log --single-version-externally-managed
+[20.925s] running egg_info
+[20.934s] creating ../../../../build/ament_mypy/ament_mypy.egg-info
+[20.934s] writing ../../../../build/ament_mypy/ament_mypy.egg-info/PKG-INFO
+[20.942s] writing dependency_links to ../../../../build/ament_mypy/ament_mypy.egg-info/dependency_links.txt
+[20.943s] writing entry points to ../../../../build/ament_mypy/ament_mypy.egg-info/entry_points.txt
+[20.944s] writing requirements to ../../../../build/ament_mypy/ament_mypy.egg-info/requires.txt
+[20.945s] writing top-level names to ../../../../build/ament_mypy/ament_mypy.egg-info/top_level.txt
+[20.967s] writing manifest file '../../../../build/ament_mypy/ament_mypy.egg-info/SOURCES.txt'
+[20.985s] reading manifest file '../../../../build/ament_mypy/ament_mypy.egg-info/SOURCES.txt'
+[21.017s] writing manifest file '../../../../build/ament_mypy/ament_mypy.egg-info/SOURCES.txt'
+[21.018s] running build
+[21.018s] running build_py
+[21.019s] creating /home/ubuntu/ros2_osh_ws/build/ament_mypy/build
+[21.019s] creating /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib
+[21.020s] creating /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy
+[21.025s] copying ament_mypy/main.py -> /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy
+[21.026s] copying ament_mypy/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy
+[21.026s] copying ament_mypy/__init__.py -> /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy
+[21.027s] creating /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy/configuration
+[21.027s] copying ament_mypy/configuration/ament_mypy.ini -> /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy/configuration
+[21.028s] running install
+[21.033s] running install_lib
+[21.040s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[21.041s]   warnings.warn(
+[21.042s] creating /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy
+[21.049s] copying /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy/main.py -> /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy
+[21.050s] copying /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy/pytest_marker.py -> /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy
+[21.051s] creating /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy/configuration
+[21.051s] copying /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy/configuration/ament_mypy.ini -> /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy/configuration
+[21.061s] copying /home/ubuntu/ros2_osh_ws/build/ament_mypy/build/lib/ament_mypy/__init__.py -> /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy
+[21.069s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy/main.py to main.cpython-310.pyc
+[21.109s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy/pytest_marker.py to pytest_marker.cpython-310.pyc
+[21.110s] byte-compiling /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy/__init__.py to __init__.cpython-310.pyc
+[21.114s] running install_data
+[21.114s] copying package.xml -> /home/ubuntu/ros2_osh_ws/install/ament_mypy/share/ament_mypy
+[21.115s] creating /home/ubuntu/ros2_osh_ws/install/ament_mypy/share/ament_index
+[21.115s] creating /home/ubuntu/ros2_osh_ws/install/ament_mypy/share/ament_index/resource_index
+[21.127s] creating /home/ubuntu/ros2_osh_ws/install/ament_mypy/share/ament_index/resource_index/packages
+[21.129s] copying resource/ament_mypy -> /home/ubuntu/ros2_osh_ws/install/ament_mypy/share/ament_index/resource_index/packages
+[21.133s] running install_egg_info
+[21.171s] Copying ../../../../build/ament_mypy/ament_mypy.egg-info to /home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages/ament_mypy-0.12.14-py3.10.egg-info
+[21.173s] running install_scripts
+[21.315s] Installing ament_mypy script to /home/ubuntu/ros2_osh_ws/install/ament_mypy/bin
+[21.315s] writing list of installed files to '/home/ubuntu/ros2_osh_ws/build/ament_mypy/install.log'
+[21.744s] Invoked command in '/home/ubuntu/ros2_osh_ws/src/rosbridge/ament_lint/ament_mypy' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8:/home/ubuntu/ros2_osh_ws/install/ament_lint:${AMENT_PREFIX_PATH} PATH=/home/ubuntu/ros2_osh_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/ubuntu/ros2_osh_ws/build/ament_mypy/prefix_override:/home/ubuntu/ros2_osh_ws/install/ament_mypy/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_flake8/lib/python3.10/site-packages:/home/ubuntu/ros2_osh_ws/install/ament_lint/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../../build/ament_mypy build --build-base /home/ubuntu/ros2_osh_ws/build/ament_mypy/build install --record /home/ubuntu/ros2_osh_ws/build/ament_mypy/install.log --single-version-externally-managed
